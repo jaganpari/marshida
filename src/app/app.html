@@ -1,35 +1,39 @@
 <header class="header">
   <div class="container nav">
-    <a class="logo" href="#home">
-      <span class="logo-icon">M</span>
-      <span>MARSHIDA <small>INTERNET SERVICES</small></span>
+    <a class="logo" href="#home" aria-label="Marshida Internet Services Home">
+      <img src="marshida-logo.png" alt="Marshida Internet Services" class="brand-logo">
     </a>
 
-    <button class="menu-toggle" (click)="menuOpen = !menuOpen">
+    <button class="menu-toggle" (click)="menuOpen = !menuOpen" aria-label="Toggle navigation">
       ☰
     </button>
 
     <nav [class.open]="menuOpen">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact" class="nav-button">Contact Us</a>
+      <a href="#home" (click)="menuOpen = true">Home</a>
+      <a href="#about" (click)="menuOpen = true">About</a>
+      <a href="#services" (click)="menuOpen = true">Services</a>
+      <a href="#contact" class="nav-button" (click)="menuOpen = true">Contact Us</a>
     </nav>
   </div>
 </header>
 
 <main>
+  <!-- HERO SECTION -->
   <section class="hero" id="home">
     <div class="container hero-content">
       <div class="hero-text">
         <span class="eyebrow">WELCOME TO MARSHIDA</span>
-        <h1>Your Trusted Partner for
+
+        <h1>
+          Your Trusted Partner for
           <span>Internet & Business Services</span>
         </h1>
+
         <p>
           Professional internet, typing, printing and document
           support services designed to make your everyday work easier.
         </p>
+
         <div class="hero-actions">
           <a href="#services" class="btn primary">Explore Services</a>
           <a href="#contact" class="btn secondary">Get in Touch</a>
@@ -39,19 +43,34 @@
       <div class="hero-visual">
         <div class="visual-card">
           <div class="visual-icon">🌐</div>
+
           <h3>Connected to Your Needs</h3>
-          <p>Internet and business support services in one place.</p>
+
+          <p>
+            Internet and business support services in one place.
+          </p>
+
           <div class="visual-line"></div>
+
           <div class="visual-stats">
-            <div><strong>Internet</strong><small>Connectivity</small></div>
-            <div><strong>Business</strong><small>Support</small></div>
+            <div>
+              <strong>Internet</strong>
+              <small>Connectivity</small>
+            </div>
+
+            <div>
+              <strong>Business</strong>
+              <small>Support</small>
+            </div>
           </div>
         </div>
+
         <div class="floating-circle">M</div>
       </div>
     </div>
   </section>
 
+  <!-- TRUST STRIP -->
   <section class="trust-strip">
     <div class="container trust-content">
       <span>🌐 Internet Services</span>
@@ -61,47 +80,67 @@
     </div>
   </section>
 
+  <!-- ABOUT SECTION -->
   <section class="section about" id="about">
     <div class="container about-grid">
       <div class="about-art">
         <div class="about-art-main">
           <span>MARSHIDA</span>
-          <h2>Making Business<br>Services Simpler.</h2>
+
+          <h2>
+            Making Business<br>
+            Services Simpler.
+          </h2>
+
           <div class="about-symbol">M</div>
         </div>
       </div>
 
       <div class="about-text">
         <span class="eyebrow">ABOUT OUR COMPANY</span>
+
         <h2>Welcome to Marshida Internet Services</h2>
+
         <p>
           Marshida Internet Services aims to provide convenient
           internet and business support services to individuals
           and organizations.
         </p>
+
         <p>
           From document preparation to printing and photocopying,
           our goal is to make everyday business tasks easier.
         </p>
-        <a href="#contact" class="text-link">Contact Our Team →</a>
+
+        <a href="#contact" class="text-link">
+          Contact Our Team →
+        </a>
       </div>
     </div>
   </section>
 
+  <!-- SERVICES SECTION -->
   <section class="section services" id="services">
     <div class="container">
       <div class="section-heading">
         <span class="eyebrow">WHAT WE OFFER</span>
+
         <h2>Our Services</h2>
-        <p>Practical solutions for your everyday business needs.</p>
+
+        <p>
+          Practical solutions for your everyday business needs.
+        </p>
       </div>
 
       <div class="service-grid">
         @for (service of services; track service.title) {
         <article class="service-card">
           <div class="service-icon">{{ service.icon }}</div>
+
           <h3>{{ service.title }}</h3>
+
           <p>{{ service.description }}</p>
+
           <a href="#contact">Enquire Now →</a>
         </article>
         }
@@ -109,90 +148,168 @@
     </div>
   </section>
 
+  <!-- CALL TO ACTION -->
   <section class="cta">
     <div class="container cta-content">
       <div>
         <span class="eyebrow">LET'S CONNECT</span>
+
         <h2>Need assistance with your business services?</h2>
-        <p>Get in touch with Marshida Internet Services.</p>
+
+        <p>
+          Get in touch with Marshida Internet Services.
+        </p>
       </div>
-      <a href="#contact" class="btn white-btn">Contact Us →</a>
+
+      <a href="#contact" class="btn white-btn">
+        Contact Us →
+      </a>
     </div>
   </section>
 
+  <!-- CONTACT US - TWO BRANCHES -->
   <section class="section contact" id="contact">
     <div class="container">
       <div class="section-heading">
-        <span class="eyebrow">GET IN TOUCH</span>
+        <span class="eyebrow">VISIT OUR OFFICES</span>
+
         <h2>Contact Us</h2>
-        <p>Have a question? Send us an enquiry.</p>
+
+        <p>
+          Visit either of our branches in Al Murar, Deira, Dubai.
+        </p>
       </div>
 
-      <div class="contact-grid">
-        <div class="contact-info">
-          <h3>Let's Talk</h3>
-          <p>We would be happy to hear from you.</p>
-          <div class="contact-item">
-            <span>👤</span>
-            <div>
-              <strong>FRIJUL MURAR</strong>
-            </div>
-          </div>
-          <div class="contact-item">
+      <div class="branch-grid">
+
+        <!-- MAIN BRANCH -->
+        <article class="branch-card main-branch">
+          <span class="branch-label">MAIN BRANCH</span>
+
+          <h3>Marshida Internet Services LLC</h3>
+
+          <div class="branch-detail">
             <span>📍</span>
             <div>
-              <strong>Location</strong>
-              <p>Deira, Dubai, United Arab Emirates</p>
+              <strong>Address</strong>
+              <p>Al Murar, Deira, Dubai, United Arab Emirates</p>
             </div>
           </div>
 
-          <div class="contact-item">
-            <span>📞</span>
+          <div class="branch-detail">
+            <span>☎️</span>
             <div>
               <strong>Phone</strong>
-              <p>0509448655, 0509171918, 0507002442</p>
+              <p>
+                <a href="tel:+97143217842">04-3217842</a>
+              </p>
             </div>
           </div>
 
-          <div class="contact-item">
+          <div class="branch-detail">
+            <span>📠</span>
+            <div>
+              <strong>Fax</strong>
+              <p>04-2974757</p>
+            </div>
+          </div>
+
+          <div class="branch-detail">
+            <span>📱</span>
+            <div>
+              <strong>Mobile</strong>
+              <p>
+                <a href="tel:+971509448655">050 9448655</a><br>
+                <a href="tel:+971509171918">050 9171918</a><br>
+              </p>
+            </div>
+          </div>
+
+          <div class="branch-detail">
             <span>✉️</span>
             <div>
               <strong>Email</strong>
-              <p>marshidanet@gmail.com</p>
+              <p>
+                <a href="mailto:marshidanet@gmail.com">
+                  marshidanet@gmail.com
+                </a>
+              </p>
             </div>
           </div>
-        </div>
+        </article>
 
-        <form class="contact-form" (ngSubmit)="submitForm()">
-          <label>Your Name</label>
-          <input name="name" [(ngModel)]="contact.name" placeholder="Enter your name" required>
+        <!-- SECOND BRANCH -->
+        <article class="branch-card second-branch">
+          <span class="branch-label">SECOND BRANCH</span>
 
-          <label>Email Address</label>
-          <input type="email" name="email" [(ngModel)]="contact.email" placeholder="Enter your email" required>
+          <h3>Marshida Typing &amp; Photocopying Services</h3>
 
-          <label>Phone Number</label>
-          <input name="phone" [(ngModel)]="contact.phone" placeholder="Enter your phone number">
+          <div class="branch-detail">
+            <span>📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>Al Murar, Deira, Dubai, United Arab Emirates</p>
+            </div>
+          </div>
 
-          <label>Your Message</label>
-          <textarea name="message" [(ngModel)]="contact.message" placeholder="How can we help you?" rows="4"
-            required></textarea>
+          <div class="branch-detail">
+            <span>☎️</span>
+            <div>
+              <strong>Phone</strong>
+              <p>
+                <a href="tel:+97142596151">04-2898612</a>
+              </p>
+            </div>
+          </div>
 
-          <button type="submit" class="btn primary submit-btn">
-            Send Enquiry →
-          </button>
-        </form>
+          <div class="branch-detail">
+            <span>📠</span>
+            <div>
+              <strong>Fax</strong>
+              <p>04-2596151</p>
+            </div>
+          </div>
+
+          <div class="branch-detail">
+            <span>📱</span>
+            <div>
+              <strong>Mobile</strong>
+              <p>
+                <a href="tel:+971509448655">050 9448655</a><br>
+                <a href="tel:+971507002442">050 7002442</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="branch-detail">
+            <span>✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>
+                <a href="mailto:marshidanet@gmail.com">
+                  marshidanet@gmail.com
+                </a>
+              </p>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
   <div class="container footer-content">
     <a class="logo footer-logo" href="#home">
-      <span class="logo-icon">M</span>
-      <span>MARSHIDA <small>INTERNET SERVICES</small></span>
+      <img src="marshida-logo.png" alt="Marshida Internet Services" class="brand-logo">
     </a>
-    <p>© 2026 Marshida Internet Services. All rights reserved.</p>
+
+    <p>
+      © 2026 Marshida Internet Services. All rights reserved.
+    </p>
+
     <a href="#home">Back to top ↑</a>
   </div>
 </footer>

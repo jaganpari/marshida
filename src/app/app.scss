@@ -19,6 +19,10 @@ html {
   margin: auto;
 }
 
+/* =========================
+   HEADER & NAVIGATION
+========================= */
+
 .header {
   background: #fff;
   position: sticky;
@@ -35,32 +39,23 @@ html {
 }
 
 .logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-  color: #102b55;
-  font-size: 19px;
-  font-weight: 800;
+  justify-content: center;
+  background: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
   text-decoration: none;
-  letter-spacing: 1px;
+  flex-shrink: 0;
 }
 
-.logo small {
+.brand-logo {
   display: block;
-  font-size: 9px;
-  letter-spacing: 2px;
-  margin-top: 4px;
-}
-
-.logo-icon {
-  width: 43px;
-  height: 43px;
-  background: #1769db;
-  color: white;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  font-size: 25px;
+  width: 280px;
+  max-width: 100%;
+  max-height: 65px;
+  height: auto;
+  object-fit: contain;
 }
 
 nav {
@@ -94,6 +89,10 @@ nav .nav-button {
   font-size: 25px;
   cursor: pointer;
 }
+
+/* =========================
+   HERO SECTION
+========================= */
 
 .hero {
   background: linear-gradient(120deg, #f2f7ff, #e5f0ff);
@@ -162,6 +161,10 @@ nav .nav-button {
   color: #1769db;
   border: 1px solid #1769db;
 }
+
+/* =========================
+   HERO VISUAL
+========================= */
 
 .hero-visual {
   position: relative;
@@ -234,6 +237,10 @@ nav .nav-button {
   z-index: 3;
 }
 
+/* =========================
+   TRUST STRIP
+========================= */
+
 .trust-strip {
   background: #102b55;
   color: white;
@@ -249,9 +256,17 @@ nav .nav-button {
   font-weight: 600;
 }
 
+/* =========================
+   COMMON SECTIONS
+========================= */
+
 .section {
   padding: 95px 0;
 }
+
+/* =========================
+   ABOUT SECTION
+========================= */
 
 .about-grid {
   display: grid;
@@ -313,6 +328,10 @@ nav .nav-button {
   font-weight: 700;
   text-decoration: none;
 }
+
+/* =========================
+   SERVICES SECTION
+========================= */
 
 .services {
   background: #f5f8fd;
@@ -376,6 +395,10 @@ nav .nav-button {
   font-weight: 700;
 }
 
+/* =========================
+   CALL TO ACTION
+========================= */
+
 .cta {
   background: linear-gradient(120deg, #1769db, #10468e);
   padding: 65px 0;
@@ -408,80 +431,111 @@ nav .nav-button {
   white-space: nowrap;
 }
 
-.contact-grid {
+/* =========================
+   CONTACT & BRANCHES
+========================= */
+
+.contact {
+  background: #ffffff;
+}
+
+.branch-grid {
   display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 65px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
 }
 
-.contact-info {
-  background: #102b55;
-  color: white;
-  border-radius: 15px;
-  padding: 40px;
+.branch-card {
+  background: #ffffff;
+  border: 1px solid #e2eaf5;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 10px 35px #153e730d;
+  transition: 0.3s;
 }
 
-.contact-info h3 {
-  font-size: 28px;
+.branch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px #153e731a;
 }
 
-.contact-info > p {
-  color: #b8cce8;
-  line-height: 1.7;
+.branch-card.main-branch {
+  border-top: 4px solid #0756a5;
 }
 
-.contact-item {
+.branch-card.second-branch {
+  border-top: 4px solid #8bcb45;
+}
+
+.branch-label {
+  display: inline-block;
+  background: #eaf3ff;
+  color: #0756a5;
+  padding: 7px 13px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.second-branch .branch-label {
+  background: #f0f8e8;
+  color: #548a20;
+}
+
+.branch-card h3 {
+  color: #102b55;
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 22px 0 28px;
+}
+
+.branch-detail {
   display: flex;
-  gap: 15px;
-  margin-top: 32px;
   align-items: flex-start;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf1f6;
 }
 
-.contact-item > span {
-  font-size: 23px;
+.branch-detail:last-child {
+  border-bottom: none;
 }
 
-.contact-item p {
-  color: #b8cce8;
-  margin-top: 7px;
+.branch-detail > span {
+  font-size: 21px;
+  min-width: 28px;
+}
+
+.branch-detail strong {
+  display: block;
+  color: #102b55;
   font-size: 14px;
-  line-height: 1.6;
+  margin-bottom: 7px;
 }
 
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.contact-form label {
+.branch-detail p {
+  color: #64748b;
   font-size: 14px;
-  font-weight: 700;
-  margin-top: 8px;
+  line-height: 1.8;
+  margin: 0;
+  overflow-wrap: anywhere;
 }
 
-.contact-form input,
-.contact-form textarea {
-  padding: 15px;
-  border: 1px solid #dce4ef;
-  border-radius: 7px;
-  font: inherit;
-  outline: none;
-  width: 100%;
+.branch-detail a {
+  color: #1769db;
+  text-decoration: none;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-  border-color: #1769db;
+.branch-detail a:hover {
+  text-decoration: underline;
 }
 
-.contact-form textarea {
-  resize: vertical;
-}
-
-.submit-btn {
-  margin-top: 12px;
-}
+/* =========================
+   FOOTER
+========================= */
 
 .footer {
   background: #091e3b;
@@ -497,7 +551,7 @@ nav .nav-button {
 }
 
 .footer-logo {
-  color: white;
+  background: #ffffff;
 }
 
 .footer-content p {
@@ -511,7 +565,20 @@ nav .nav-button {
   font-size: 13px;
 }
 
+/* =========================
+   TABLET & MOBILE
+========================= */
+
 @media (max-width: 768px) {
+  .nav {
+    min-height: 75px;
+  }
+
+  .brand-logo {
+    width: 220px;
+    max-height: 58px;
+  }
+
   .menu-toggle {
     display: block;
   }
@@ -519,7 +586,7 @@ nav .nav-button {
   nav {
     display: none;
     position: absolute;
-    top: 82px;
+    top: 75px;
     left: 0;
     right: 0;
     background: white;
@@ -539,8 +606,7 @@ nav .nav-button {
   }
 
   .hero-content,
-  .about-grid,
-  .contact-grid {
+  .about-grid {
     grid-template-columns: 1fr;
     gap: 35px;
   }
@@ -562,13 +628,35 @@ nav .nav-button {
     align-items: flex-start;
   }
 
+  .branch-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .branch-card {
+    padding: 28px;
+  }
+
   .footer-content {
     flex-direction: column;
     text-align: center;
   }
 }
 
+/* =========================
+   SMALL MOBILE
+========================= */
+
 @media (max-width: 480px) {
+  .container {
+    width: 92%;
+  }
+
+  .brand-logo {
+    width: 190px;
+    max-height: 52px;
+  }
+
   .service-grid {
     grid-template-columns: 1fr;
   }
@@ -590,7 +678,15 @@ nav .nav-button {
     padding: 65px 0;
   }
 
-  .contact-info {
-    padding: 28px;
+  .branch-card {
+    padding: 22px;
+  }
+
+  .branch-card h3 {
+    font-size: 20px;
+  }
+
+  .footer-logo .brand-logo {
+    width: 190px;
   }
 }
