@@ -11,17 +11,16 @@
   "background_color": "#ffffff",
   "screenshots": [
     {
-      "src": "screenshots/mobile.png",
-      "sizes": "540x960",
+      "src": "/screenshots/mobile.png",
+      "sizes": "410x877",
       "type": "image/png",
-      "label": "Marshida mobile website"
+      "form_factor": "narrow"
     },
     {
-      "src": "screenshots/desktop.png",
-      "sizes": "1280x720",
+      "src": "/screenshots/desktop.png",
+      "sizes": "1906x955",
       "type": "image/png",
-      "form_factor": "wide",
-      "label": "Marshida desktop website"
+      "form_factor": "wide"
     }
   ],
   "icons": [
