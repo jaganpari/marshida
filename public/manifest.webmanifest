@@ -2,6 +2,7 @@
 {
   "name": "Marshida Internet Services",
   "short_name": "Marshida",
+  "id": "/",
   "description": "Internet, typing, printing, photocopying and business support services in Dubai.",
   "start_url": "./",
   "scope": "./",
