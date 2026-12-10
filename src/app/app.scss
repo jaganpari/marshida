@@ -162,6 +162,21 @@ nav .nav-button {
   border: 1px solid #1769db;
 }
 
+.install-btn {
+  background: #a8cf45;
+  color: #15396f;
+  border: 2px solid #a8cf45;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+.install-btn:hover {
+  background: #15396f;
+  color: #ffffff;
+  border-color: #15396f;
+}
+
 /* =========================
    HERO VISUAL
 ========================= */

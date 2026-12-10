@@ -12,6 +12,37 @@ import { FormsModule } from '@angular/forms';
 export class App {
   menuOpen = false;
 
+    installPromptAvailable = false;
+
+  private deferredPrompt: any;
+
+  constructor() {
+    window.addEventListener('beforeinstallprompt', (event: Event) => {
+      event.preventDefault();
+
+      this.deferredPrompt = event;
+      this.installPromptAvailable = true;
+    });
+
+    window.addEventListener('appinstalled', () => {
+      this.installPromptAvailable = false;
+      this.deferredPrompt = null;
+    });
+  }
+
+  async installApp() {
+    if (!this.deferredPrompt) {
+      return;
+    }
+
+    this.deferredPrompt.prompt();
+
+    await this.deferredPrompt.userChoice;
+
+    this.deferredPrompt = null;
+    this.installPromptAvailable = false;
+  }
+
   services = [
     {
       icon: '🧾',

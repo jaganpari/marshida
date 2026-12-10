@@ -37,6 +37,12 @@
         <div class="hero-actions">
           <a href="#services" class="btn primary">Explore Services</a>
           <a href="#contact" class="btn secondary">Get in Touch</a>
+
+          @if (installPromptAvailable) {
+          <button class="btn install-btn" (click)="installApp()">
+            📲 Install Marshida App
+          </button>
+          }
         </div>
       </div>
 
