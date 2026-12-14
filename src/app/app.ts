@@ -1,20 +1,33 @@
 
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { Contact } from './contact/contact';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+import {
+  faWhatsapp,
+  faFacebook,
+  faYoutube,
+  faLinkedin
+} from '@fortawesome/free-brands-svg-icons';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [FormsModule],
+  imports: [FormsModule, Contact, FontAwesomeModule],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
 export class App {
   menuOpen = false;
 
-    installPromptAvailable = false;
+  installPromptAvailable = false;
 
   private deferredPrompt: any;
+
+  faWhatsapp = faWhatsapp;
+  faFacebook = faFacebook;
+  faYoutube = faYoutube;
+  faLinkedin = faLinkedin;
 
   constructor() {
     window.addEventListener('beforeinstallprompt', (event: Event) => {
@@ -219,4 +232,16 @@ export class App {
     window.location.href =
       `mailto:YOUR_EMAIL@example.com?subject=${subject}&body=${body}`;
   }
+
+navigateTo(sectionId: string): void {
+  this.menuOpen = false;
+
+  setTimeout(() => {
+    document.getElementById(sectionId)?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+  }, 50);
+}
+
 }

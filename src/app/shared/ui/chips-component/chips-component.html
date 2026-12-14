@@ -1,0 +1,11 @@
+<div class="chips">
+
+    @for(tech of technologies(); track tech){
+
+    <span appHighlight>{{tech}}</span>
+
+    } @empty {
+    <div class="no-results">No technologies found.</div>
+    }
+
+</div>

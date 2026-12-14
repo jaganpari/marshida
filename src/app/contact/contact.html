@@ -1,0 +1,11 @@
+<section class="contact">
+  <div class="contact-grid">
+    <form [formGroup]="contactForm" (ngSubmit)="submit()">
+      <mat-form-field appearance="outline"><mat-label>{{ 'Name' | t }}</mat-label><input matInput formControlName="name"></mat-form-field>
+      <mat-form-field appearance="outline"><mat-label>{{ 'Email' | t }}</mat-label><input matInput formControlName="email"></mat-form-field>
+      <mat-form-field appearance="outline"><mat-label>{{ 'Phone' | t }}</mat-label><input matInput formControlName="phone"></mat-form-field>
+      <mat-form-field appearance="outline"><mat-label>{{ 'Message' | t }}</mat-label><textarea rows="3" matInput formControlName="message"></textarea></mat-form-field>
+      <button mat-raised-button class="nav-button" type="submit">{{ 'Send Message' | t }}</button>
+    </form>
+  </div>
+</section>

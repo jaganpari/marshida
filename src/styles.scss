@@ -1,3 +1,41 @@
+// Include theming for Angular Material with `mat.theme()`.
+// This Sass mixin will define CSS variables that are used for styling Angular Material
+// components according to the Material 3 design spec.
+// Learn more about theming and how to use it for your application's
+// custom components at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+body {
+  // Default the application to a light color theme. This can be changed to
+  // `dark` to enable the dark color theme, or to `light dark` to defer to the
+  // user's system settings.
+  color-scheme: light;
+
+  // Set a default background, font and text colors for the application using
+  // Angular Material's system-level CSS variables. Learn more about these
+  // variables at https://material.angular.dev/guide/system-variables
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+
+  // Reset the user agent margin.
+  margin: 0;
+  height: 100%;
+}
 
 * {
   box-sizing: border-box;
@@ -21,6 +59,274 @@ img {
   height: auto;
 }
 
-button, input, textarea {
+button,
+input,
+textarea {
   font: inherit;
+}
+
+
+/* =====================================
+   MARSHIDA HERO - RESPONSIVE FIX
+===================================== */
+
+.hero,
+.hero * {
+  box-sizing: border-box;
+}
+
+.hero {
+  width: 100%;
+  min-height: 720px;
+  padding: 85px 0 90px;
+  overflow: hidden;
+}
+
+/* MAIN CONTAINER */
+.hero > .hero-content {
+  width: calc(100% - 80px);
+  max-width: 1700px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  align-items: center;
+  gap: clamp(35px, 5vw, 85px);
+}
+
+/* LEFT CONTENT */
+.hero-text {
+  width: 100%;
+  max-width: 780px;
+  min-width: 0;
+}
+
+.hero-text h1 {
+  max-width: 760px;
+  font-size: clamp(42px, 4.3vw, 66px);
+  line-height: 1.13;
+  letter-spacing: -1.5px;
+  overflow-wrap: break-word;
+}
+
+.hero-text > p {
+  max-width: 680px;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* BUTTON ALIGNMENT */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* RIGHT GLASS CARD */
+.hero-visual {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding: 15px 0px 25px 0;
+}
+
+.visual-card {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+/* FLOATING LOGO - KEEP INSIDE */
+.floating-circle {
+  width: 78px;
+  height: 78px;
+  right: 5px;
+  bottom: 5px;
+  z-index: 2;
+}
+
+/* TRUST ITEMS */
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+}
+
+/* =====================================
+   LARGE TABLETS
+===================================== */
+
+@media (max-width: 1100px) {
+
+  .hero {
+    padding: 75px 0 90px;
+  }
+
+  .hero > .hero-content {
+    width: calc(100% - 60px);
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+    gap: 35px;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(38px, 4.5vw, 54px);
+  }
+
+  .visual-card {
+    padding: 30px;
+  }
+
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 850px) {
+
+  .hero {
+    min-height: auto;
+    padding: 80px 0 85px;
+  }
+
+  .hero > .hero-content {
+    width: calc(100% - 50px);
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero-text {
+    max-width: 720px;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(42px, 7vw, 60px);
+  }
+
+  .hero-visual {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 0 20px 20px 0;
+  }
+
+  .visual-card {
+    max-width: 420px;
+  }
+
+  .floating-circle {
+    right: 0;
+    bottom: 0;
+  }
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+  .hero {
+    padding: 65px 0 75px;
+  }
+
+  .hero > .hero-content {
+    width: calc(100% - 36px);
+    gap: 45px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding: 9px 12px;
+    color: #1769db;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(34px, 9vw, 43px);
+    line-height: 1.16;
+    letter-spacing: -1px;
+  }
+
+  .hero-text > p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-trust {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 32px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    padding: 0 10px 15px 0;
+  }
+
+  .visual-card {
+    padding: 25px;
+    border-radius: 18px;
+  }
+
+  .visual-card h3 {
+    font-size: 22px;
+  }
+
+  .floating-circle {
+    width: 65px;
+    height: 65px;
+    right: 0;
+    bottom: 0;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+}
+
+/* =====================================
+   VERY SMALL MOBILE
+===================================== */
+
+@media (max-width: 360px) {
+
+  .hero > .hero-content {
+    width: calc(100% - 28px);
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .visual-card {
+    padding: 20px;
+  }
+
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
 }
