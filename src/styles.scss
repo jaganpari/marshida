@@ -19,6 +19,9 @@ body {
   padding: 0;
   overflow-x: hidden;
 }
+html {
+  scroll-padding-top: 90px;
+}
 .container {
   width: min(1920px, 90%) !important;
   margin: auto;

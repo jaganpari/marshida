@@ -27,11 +27,11 @@
           <p>{{ service.description }}</p>
 
           <a
-            href="#contact"
-            [attr.aria-label]="'Enquire about ' + service.title"
-          >
-            Enquire Now →
-          </a>
+  [routerLink]="['/services', service.slug]"
+  [attr.aria-label]="'Learn more about ' + service.title"
+>
+  Learn More →
+</a>
 
         </article>
       }

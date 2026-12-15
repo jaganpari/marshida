@@ -1,11 +1,8 @@
+
 import { Component } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+
 import { Header } from './components/header/header';
-import { Hero } from './components/hero/hero';
-import { About } from './components/about/about';
-import { Services } from './components/services/services';
-import { Portfolio } from './components/portfolio/portfolio';
-import { Cta } from './components/cta/cta';
-import { ContactSection } from './components/contact-section/contact-section';
 import { Footer } from './components/footer/footer';
 
 @Component({
@@ -13,13 +10,8 @@ import { Footer } from './components/footer/footer';
   standalone: true,
   imports: [
     Header,
-    Hero,
-    About,
-    Services,
-    Portfolio,
-    Cta,
-    ContactSection,
-    Footer
+    Footer,
+    RouterOutlet
   ],
   templateUrl: './app.html',
   styleUrl: './app.scss'

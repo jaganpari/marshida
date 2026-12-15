@@ -1,0 +1,43 @@
+
+@if (service) {
+  <section class="section service-detail">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow">MARSHIDA INTERNET SERVICES</span>
+
+        <h1>{{ service.title }}</h1>
+
+        <p>{{ service.description }}</p>
+      </div>
+
+      <article class="service-detail-content">
+
+        <h2>{{ service.title }} in Dubai</h2>
+
+        <p>{{ service.description }}</p>
+
+        <p>
+          At Marshida Internet Services LLC, we provide professional
+          assistance tailored to your requirements. Our team helps
+          individuals and businesses with the relevant documentation
+          and procedures.
+        </p>
+
+        <a href="/#contact" class="btn btn-primary">
+          Enquire About This Service
+        </a>
+
+      </article>
+
+    </div>
+  </section>
+} @else {
+  <section class="section">
+    <div class="container">
+      <h1>Service Not Found</h1>
+      <p>The requested service could not be found.</p>
+      <a href="/">Return to Homepage</a>
+    </div>
+  </section>
+}
