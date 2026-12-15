@@ -1,112 +1,126 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Homepage -->
   <url>
     <loc>https://marshidanet.com/</loc>
   </url>
 
-  <!-- Tax Services -->
   <url>
     <loc>https://marshidanet.com/services/vat-registration</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/corporate-tax-registration</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/invoice-preparation-filing</loc>
   </url>
 
-  <!-- Designing and Printing -->
   <url>
     <loc>https://marshidanet.com/services/letterhead-designing-printing</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/visiting-card-designing-printing</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/professional-cv-making</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/company-stamp-making</loc>
   </url>
 
-  <!-- Web and Software Development -->
   <url>
     <loc>https://marshidanet.com/services/website-development-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/custom-software-development</loc>
   </url>
+
+  <url>
+    <loc>https://marshidanet.com/services/seo-services-dubai</loc>
+  </url>
+
   <url>
     <loc>https://marshidanet.com/services/mobile-app-development</loc>
   </url>
 
-  <!-- Digital Marketing -->
-  <url>
-    <loc>https://marshidanet.com/services/seo-services-dubai</loc>
-  </url>
   <url>
     <loc>https://marshidanet.com/services/digital-marketing-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/social-media-marketing</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/google-ads-management</loc>
   </url>
 
-  <!-- Business Services -->
   <url>
     <loc>https://marshidanet.com/services/business-setup-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/local-sponsorship-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/trade-licence-new-renewal</loc>
   </url>
 
-  <!-- UAE Government Services -->
   <url>
     <loc>https://marshidanet.com/services/tasheel-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/amer-services-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/medical-typing-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/emirates-id-typing-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/health-insurance-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/dubai-municipality-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/rta-services-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/dubai-police-e-services</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/certificate-attestation-dubai</loc>
   </url>
 
-  <!-- Typing and Document Services -->
   <url>
     <loc>https://marshidanet.com/services/arabic-english-typing</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/photocopy-services-dubai</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/document-lamination</loc>
   </url>
+
   <url>
     <loc>https://marshidanet.com/services/book-binding-services</loc>
   </url>
