@@ -2,7 +2,7 @@
 <header class="header">
   <div class="container nav">
 
-    <a class="logo" href="#home" aria-label="Marshida Internet Services Home">
+    <a class="logo" href="javascript:void(0)" (click)="navigateTo('home')" aria-label="Marshida Internet Services Home">
       <img src="marshida-logo.png"
            alt="Marshida Internet Services"
            class="brand-logo">
@@ -21,7 +21,8 @@
   <a href="javascript:void(0)" (click)="navigateTo('home')">Home</a>
   <a href="javascript:void(0)" (click)="navigateTo('about')">About</a>
   <a href="javascript:void(0)" (click)="navigateTo('services')">Services</a>
-  <a href="javascript:void(0)" class="nav-button" (click)="navigateTo('contact')">
+  <a href="javascript:void(0)" (click)="navigateTo('portfolio')">Portfolio</a>
+  <a href="javascript:void(0)" (click)="navigateTo('contact')">
     Contact Us
   </a>
 </nav>
@@ -234,6 +235,61 @@
       </div>
     </div>
   </section>
+
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio section" id="portfolio">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">OUR WORK</span>
+      <h2>Websites Developed by MarshidaNet</h2>
+      <p>
+        We proudly design and develop professional websites
+        that help businesses establish their online presence.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- Website 1 -->
+      <div class="portfolio-card">
+        <div class="portfolio-image">
+          <img src="images/uptodate.png"
+               alt="Website developed by MarshidaNet">
+        </div>
+        <div class="portfolio-info">
+          <h3>Uptodate Trading FZE</h3>
+          <p>Professional website design and development.</p>
+          <a href="https://uptodatetrading.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Website 2 -->
+      <div class="portfolio-card">
+        <div class="portfolio-image">
+          <img src="images/chendooran.png"
+               alt="Website developed by MarshidaNet">
+        </div>
+        <div class="portfolio-info">
+          <h3>Chendooran Technical Works LLC</h3>
+          <p>Modern and responsive website development.</p>
+          <a href="https://chendoorantechnicalworks.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 
   <!-- CALL TO ACTION -->
   <section class="cta">

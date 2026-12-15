@@ -159,7 +159,7 @@ export class App {
       description: 'Professional medical typing and documentation services to assist individuals with medical applications, health insurance documentation, medical fitness applications, appointment forms and other healthcare-related paperwork in the UAE.'
     },
     {
-      icon: '🪪',
+      icon: '🆔',
       title: 'Emirates ID Typing Services',
       description: 'Professional Emirates ID typing and application assistance, including new applications, renewals, replacement requests, document preparation and related identity card procedures in the UAE.'
     },
@@ -230,7 +230,7 @@ export class App {
     );
 
     window.location.href =
-      `mailto:YOUR_EMAIL@example.com?subject=${subject}&body=${body}`;
+      `mailto:marshidanet@gmail.com?subject=${subject}&body=${body}`;
   }
 
 navigateTo(sectionId: string): void {
