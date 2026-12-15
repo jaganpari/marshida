@@ -12,32 +12,83 @@
 
         <h1>{{ service.title }} in Dubai</h1>
 
-        <p>{{ service.description }}</p>
+        @if (pageContent) {
+          <p>{{ pageContent.introduction }}</p>
+        } @else {
+          <p>{{ service.description }}</p>
+        }
 
       </div>
 
       <article class="service-detail-content">
 
-        <h2>
-          Professional {{ service.title }} Services
-        </h2>
+        @if (pageContent) {
 
-        <p>{{ service.description }}</p>
+          @for (section of pageContent.sections; track section.heading) {
 
-        <p>
-          At Marshida Internet Services LLC, we assist individuals
-          and businesses in Dubai with their service requirements,
-          relevant documentation and applicable procedures.
-        </p>
+            <section class="service-content-section">
 
-        <p>
-          Contact our team to discuss your requirements and
-          receive further information about this service.
-        </p>
+              <h2>{{ section.heading }}</h2>
 
-        <a href="/#contact" class="btn btn-primary">
-          Enquire About This Service
-        </a>
+              @for (paragraph of section.paragraphs; track $index) {
+                <p>{{ paragraph }}</p>
+              }
+
+              @if (section.bullets?.length) {
+                <ul>
+                  @for (item of section.bullets; track item) {
+                    <li>{{ item }}</li>
+                  }
+                </ul>
+              }
+
+            </section>
+
+          }
+
+          <section class="service-faq">
+
+            <h2>Frequently Asked Questions</h2>
+
+            @for (faq of pageContent.faqs; track faq.question) {
+
+              <div class="faq-item">
+                <h3>{{ faq.question }}</h3>
+                <p>{{ faq.answer }}</p>
+              </div>
+
+            }
+
+          </section>
+
+        } @else {
+
+          <h2>About {{ service.title }}</h2>
+
+          <p>{{ service.description }}</p>
+
+          <p>
+            Contact Marshida Internet Services LLC to discuss
+            your requirements and receive further information
+            about this service.
+          </p>
+
+        }
+
+        <div class="service-enquiry">
+
+          <h2>Need Assistance?</h2>
+
+          <p>
+            Contact our team to discuss your requirements and
+            learn how Marshida can assist you.
+          </p>
+
+          <a href="/#contact" class="btn btn-primary">
+            Enquire About This Service
+          </a>
+
+        </div>
 
       </article>
 
@@ -45,6 +96,7 @@
 
   </section>
 } @else {
+
   <section class="section">
 
     <div class="container">
@@ -62,4 +114,5 @@
     </div>
 
   </section>
+
 }

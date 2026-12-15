@@ -6,6 +6,24 @@ import { Title, Meta } from '@angular/platform-browser';
 
 import { Services } from '../../components/services/services';
 
+interface ServiceSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+interface ServiceFaq {
+  question: string;
+  answer: string;
+}
+
+interface ServicePageContent {
+  metaDescription: string;
+  introduction: string;
+  sections: ServiceSection[];
+  faqs: ServiceFaq[];
+}
+
 @Component({
   selector: 'app-service-detail',
   standalone: true,
@@ -20,7 +38,96 @@ export class ServiceDetail implements OnInit {
 
   private servicesData = new Services();
 
-  service: any;
+  service: any = null;
+  pageContent: ServicePageContent | null = null;
+
+  private readonly serviceContent: Record<string, ServicePageContent> = {
+
+    'vat-registration': {
+      metaDescription:
+        'Get assistance with VAT registration in Dubai, UAE. Marshida supports businesses with registration information and documentation preparation.',
+
+      introduction:
+        'VAT registration is an important compliance step for businesses operating in the UAE. Marshida Internet Services LLC assists businesses in Dubai with understanding the registration process and preparing relevant information for their application.',
+
+      sections: [
+        {
+          heading: 'Understanding VAT Registration in the UAE',
+          paragraphs: [
+            'Value Added Tax (VAT) is an indirect tax applied to eligible supplies of goods and services in the UAE. Businesses should assess their activities and taxable supplies to determine whether VAT registration is required or whether voluntary registration may be available.',
+            'Registration requirements depend on the business circumstances and the applicable Federal Tax Authority (FTA) rules. Businesses should refer to the latest official guidance when assessing their obligations.'
+          ]
+        },
+        {
+          heading: 'Who May Need VAT Registration?',
+          paragraphs: [
+            'Businesses making taxable supplies in the UAE may need to assess whether they meet the applicable mandatory registration conditions. Some businesses may also qualify for voluntary registration.',
+            'The correct position depends on factors such as taxable turnover, relevant expenses and the nature of business activities. If you are unsure about your position, seek clarification before submitting an application.'
+          ]
+        },
+        {
+          heading: 'How Marshida Can Assist',
+          paragraphs: [
+            'Marshida provides administrative assistance to businesses in Dubai with their VAT registration requirements. We can help you understand the information involved and prepare relevant details for the registration process.'
+          ],
+          bullets: [
+            'Discuss your business registration requirements.',
+            'Help identify relevant business and contact information.',
+            'Assist with organising supporting information and documents.',
+            'Provide guidance on the application process and next steps.'
+          ]
+        },
+        {
+          heading: 'Information to Prepare',
+          paragraphs: [
+            'The information required can vary depending on your business structure and circumstances. Having relevant business records available can help make the preparation process more efficient.'
+          ],
+          bullets: [
+            'Valid trade licence and business details.',
+            'Business contact information.',
+            'Details of business activities and taxable supplies.',
+            'Relevant financial records and turnover information.',
+            'Existing tax registration details, if applicable.'
+          ]
+        },
+        {
+          heading: 'Why Choose Marshida?',
+          paragraphs: [
+            'Marshida Internet Services LLC supports individuals and businesses in Dubai with practical business and administrative services. Our team aims to make the preparation process clearer and more convenient, while helping you understand the information needed for your requirements.'
+          ]
+        }
+      ],
+
+      faqs: [
+        {
+          question: 'What is VAT registration?',
+          answer:
+            'VAT registration is the process through which an eligible business registers with the UAE Federal Tax Authority for Value Added Tax purposes.'
+        },
+        {
+          question: 'Is VAT registration required for every business in the UAE?',
+          answer:
+            'No. The requirement depends on the business activities and applicable taxable supply or expense thresholds. Businesses should check the latest FTA rules to determine their position.'
+        },
+        {
+          question: 'Can Marshida help with VAT registration?',
+          answer:
+            'Marshida can assist with understanding the process and preparing relevant business information and documentation. Registration decisions and approvals are handled by the Federal Tax Authority.'
+        },
+        {
+          question: 'What information should I prepare?',
+          answer:
+            'Business licence details, contact information, business activity details and relevant financial records may be useful. The exact information depends on your circumstances.'
+        },
+        {
+          question: 'How can I enquire about VAT registration assistance?',
+          answer:
+            'You can contact Marshida through the enquiry section on this website to discuss your business requirements.'
+        }
+      ]
+    }
+
+  };
 
   ngOnInit(): void {
 
@@ -30,9 +137,11 @@ export class ServiceDetail implements OnInit {
 
       this.service = this.servicesData.services.find(
         item => item.slug === slug
-      );
+      ) ?? null;
 
-      if (!this.service) {
+      if (!this.service || !slug) {
+        this.pageContent = null;
+
         this.titleService.setTitle(
           'Service Not Found | Marshida'
         );
@@ -45,7 +154,9 @@ export class ServiceDetail implements OnInit {
         return;
       }
 
-      this.updateSeoMetadata(slug!);
+      this.pageContent = this.serviceContent[slug] ?? null;
+
+      this.updateSeoMetadata(slug);
 
     });
 
@@ -57,9 +168,8 @@ export class ServiceDetail implements OnInit {
       `${this.service.title} in Dubai, UAE | Marshida`;
 
     const pageDescription =
-      this.service.description.length > 155
-        ? this.service.description.substring(0, 152) + '...'
-        : this.service.description;
+      this.pageContent?.metaDescription ??
+      this.service.description.substring(0, 155);
 
     const pageUrl =
       `https://marshidanet.com/services/${slug}`;
@@ -67,22 +177,18 @@ export class ServiceDetail implements OnInit {
     const socialImage =
       'https://marshidanet.com/images/og-marshida.png';
 
-    // Browser title
     this.titleService.setTitle(pageTitle);
 
-    // Meta description
     this.metaService.updateTag({
       name: 'description',
       content: pageDescription
     });
 
-    // Robots
     this.metaService.updateTag({
       name: 'robots',
       content: 'index, follow'
     });
 
-    // Canonical URL
     let canonical = this.document.querySelector(
       'link[rel="canonical"]'
     ) as HTMLLinkElement | null;
@@ -95,7 +201,6 @@ export class ServiceDetail implements OnInit {
 
     canonical.href = pageUrl;
 
-    // Open Graph
     this.metaService.updateTag({
       property: 'og:type',
       content: 'website'
@@ -121,7 +226,6 @@ export class ServiceDetail implements OnInit {
       content: socialImage
     });
 
-    // Twitter
     this.metaService.updateTag({
       name: 'twitter:card',
       content: 'summary_large_image'
@@ -142,6 +246,38 @@ export class ServiceDetail implements OnInit {
       content: socialImage
     });
 
+    // FAQ Structured Data
+if (this.pageContent?.faqs?.length) {
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: this.pageContent.faqs.map(faq => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: faq.answer
+      }
+    }))
+  };
+
+  let script = this.document.querySelector(
+    'script[type="application/ld+json"][data-page-faq]'
+  ) as HTMLScriptElement | null;
+
+  if (!script) {
+    script = this.document.createElement('script');
+    script.type = 'application/ld+json';
+    script.setAttribute('data-page-faq', 'true');
+    this.document.head.appendChild(script);
   }
+
+  script.textContent = JSON.stringify(faqSchema);
+
+}
+
+  }
+  
 
 }
