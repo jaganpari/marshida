@@ -1,27 +1,38 @@
 
 @if (service) {
   <section class="section service-detail">
+
     <div class="container">
 
       <div class="section-heading">
-        <span class="eyebrow">MARSHIDA INTERNET SERVICES</span>
 
-        <h1>{{ service.title }}</h1>
+        <span class="eyebrow">
+          MARSHIDA INTERNET SERVICES
+        </span>
+
+        <h1>{{ service.title }} in Dubai</h1>
 
         <p>{{ service.description }}</p>
+
       </div>
 
       <article class="service-detail-content">
 
-        <h2>{{ service.title }} in Dubai</h2>
+        <h2>
+          Professional {{ service.title }} Services
+        </h2>
 
         <p>{{ service.description }}</p>
 
         <p>
-          At Marshida Internet Services LLC, we provide professional
-          assistance tailored to your requirements. Our team helps
-          individuals and businesses with the relevant documentation
-          and procedures.
+          At Marshida Internet Services LLC, we assist individuals
+          and businesses in Dubai with their service requirements,
+          relevant documentation and applicable procedures.
+        </p>
+
+        <p>
+          Contact our team to discuss your requirements and
+          receive further information about this service.
         </p>
 
         <a href="/#contact" class="btn btn-primary">
@@ -31,13 +42,24 @@
       </article>
 
     </div>
+
   </section>
 } @else {
   <section class="section">
+
     <div class="container">
+
       <h1>Service Not Found</h1>
-      <p>The requested service could not be found.</p>
-      <a href="/">Return to Homepage</a>
+
+      <p>
+        The requested service could not be found.
+      </p>
+
+      <a href="/">
+        Return to Homepage
+      </a>
+
     </div>
+
   </section>
 }

@@ -1,5 +1,6 @@
 
 import { Component, OnInit, inject } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 import { Title, Meta } from '@angular/platform-browser';
 
@@ -15,45 +16,86 @@ export class ServiceDetail implements OnInit {
   private route = inject(ActivatedRoute);
   private titleService = inject(Title);
   private metaService = inject(Meta);
+  private document = inject(DOCUMENT);
 
   private servicesData = new Services();
 
   service: any;
 
   ngOnInit(): void {
-    const slug = this.route.snapshot.paramMap.get('slug');
 
-    this.service = this.servicesData.services.find(
-      item => item.slug === slug
-    );
+    this.route.paramMap.subscribe(params => {
 
-    if (!this.service) {
-      return;
-    }
+      const slug = params.get('slug');
 
-    const pageTitle = `${this.service.title} in Dubai, UAE | Marshida`;
+      this.service = this.servicesData.services.find(
+        item => item.slug === slug
+      );
+
+      if (!this.service) {
+        this.titleService.setTitle(
+          'Service Not Found | Marshida'
+        );
+
+        this.metaService.updateTag({
+          name: 'robots',
+          content: 'noindex, follow'
+        });
+
+        return;
+      }
+
+      this.updateSeoMetadata(slug!);
+
+    });
+
+  }
+
+  private updateSeoMetadata(slug: string): void {
+
+    const pageTitle =
+      `${this.service.title} in Dubai, UAE | Marshida`;
+
     const pageDescription =
-      `${this.service.description} Contact Marshida Internet Services LLC in Dubai for assistance.`;
+      this.service.description.length > 155
+        ? this.service.description.substring(0, 152) + '...'
+        : this.service.description;
 
-    const pageUrl = `https://marshidanet.com/services/${slug}`;
+    const pageUrl =
+      `https://marshidanet.com/services/${slug}`;
 
+    const socialImage =
+      'https://marshidanet.com/images/og-marshida.png';
+
+    // Browser title
     this.titleService.setTitle(pageTitle);
 
+    // Meta description
     this.metaService.updateTag({
       name: 'description',
       content: pageDescription
     });
 
+    // Robots
     this.metaService.updateTag({
       name: 'robots',
       content: 'index, follow'
     });
 
-    this.metaService.updateTag({
-      rel: 'canonical',
-      href: pageUrl
-    });
+    // Canonical URL
+    let canonical = this.document.querySelector(
+      'link[rel="canonical"]'
+    ) as HTMLLinkElement | null;
 
+    if (!canonical) {
+      canonical = this.document.createElement('link');
+      canonical.rel = 'canonical';
+      this.document.head.appendChild(canonical);
+    }
+
+    canonical.href = pageUrl;
+
+    // Open Graph
     this.metaService.updateTag({
       property: 'og:type',
       content: 'website'
@@ -75,6 +117,12 @@ export class ServiceDetail implements OnInit {
     });
 
     this.metaService.updateTag({
+      property: 'og:image',
+      content: socialImage
+    });
+
+    // Twitter
+    this.metaService.updateTag({
       name: 'twitter:card',
       content: 'summary_large_image'
     });
@@ -88,5 +136,12 @@ export class ServiceDetail implements OnInit {
       name: 'twitter:description',
       content: pageDescription
     });
+
+    this.metaService.updateTag({
+      name: 'twitter:image',
+      content: socialImage
+    });
+
   }
+
 }
