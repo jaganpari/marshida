@@ -1,0 +1,270 @@
+
+.portfolio-section {
+  padding: 100px 5%;
+  background: var(--background);
+  color: var(--text);
+}
+
+.portfolio-container {
+  max-width: 1920px;
+  margin: auto;
+}
+
+/* Heading */
+
+.portfolio-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.portfolio-eyebrow {
+  display: inline-block;
+  color: #548a20;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.portfolio-heading h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 20px;
+  color: var(--text);
+}
+
+.portfolio-heading h2 span {
+  color: #548a20;
+}
+
+.portfolio-heading p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--subtitle);
+  margin: 0;
+}
+
+/* Grid */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  align-items: stretch;
+}
+
+/* Card */
+
+.portfolio-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12);
+}
+
+/* Image preview */
+
+.portfolio-image {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  background: #eef1eb;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s ease;
+}
+
+.portfolio-card:hover .portfolio-image img {
+  transform: scale(1.05);
+}
+
+/* Project number */
+
+.project-number {
+  position: absolute;
+  z-index: 2;
+  top: 18px;
+  left: 18px;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #548a20;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Preview button */
+
+.preview-link {
+  position: absolute;
+  z-index: 2;
+  right: 18px;
+  bottom: 18px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #548a20;
+  color: white;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 24px;
+  transition: background 0.3s ease;
+}
+
+.preview-link:hover {
+  background: #3f6c17;
+}
+
+/* Project information */
+
+.portfolio-info {
+  padding: 30px;
+}
+
+.project-category {
+  color: #548a20;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 13px;
+}
+
+.portfolio-info h3 {
+  font-size: 23px;
+  line-height: 1.4;
+  font-weight: 800;
+  color: var(--text);
+  margin: 0 0 13px;
+}
+
+.portfolio-info p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--subtitle);
+  margin: 0 0 24px;
+}
+
+/* Website link */
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #548a20;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.project-link:hover {
+  gap: 18px;
+}
+
+.project-link span {
+  font-size: 20px;
+}
+
+/* Bottom message */
+
+.portfolio-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 55px;
+  text-align: center;
+}
+
+.portfolio-bottom p {
+  color: var(--subtitle);
+  margin: 0;
+}
+
+.portfolio-bottom a {
+  color: #548a20;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .portfolio-section {
+    padding: 75px 5%;
+  }
+
+  .portfolio-grid {
+    gap: 22px;
+  }
+
+  .portfolio-image {
+    height: 240px;
+  }
+
+  .portfolio-info {
+    padding: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .portfolio-section {
+    padding: 65px 5%;
+  }
+
+  .portfolio-heading {
+    margin-bottom: 35px;
+  }
+
+  .portfolio-heading p {
+    font-size: 15px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .portfolio-image {
+    height: 230px;
+  }
+
+  .portfolio-info {
+    padding: 23px;
+  }
+
+  .portfolio-info h3 {
+    font-size: 21px;
+  }
+
+  .portfolio-bottom {
+    flex-direction: column;
+    margin-top: 40px;
+  }
+}

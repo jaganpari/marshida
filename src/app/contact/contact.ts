@@ -44,7 +44,19 @@ export class Contact {
     message: ['', Validators.required]
   });
 
+  isInvalid(fieldName: string): boolean {
+  const control = this.contactForm.get(fieldName);
+
+  return !!(
+    control &&
+    control.invalid &&
+    (control.touched || this.submitted)
+  );
+}
+
   submit() {
+
+    this.submitted = true;
 
     if (this.contactForm.invalid) {
       this.contactForm.markAllAsTouched();

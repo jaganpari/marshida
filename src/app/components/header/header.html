@@ -1,0 +1,31 @@
+<header class="header">
+  <div class="container nav">
+
+    <a class="logo" href="javascript:void(0)" (click)="navigateTo('home')" aria-label="Marshida Internet Services Home">
+      <img src="marshida-logo.png"
+           alt="Marshida Internet Services"
+           class="brand-logo">
+    </a>
+
+    <button
+      class="menu-toggle"
+      (click)="menuOpen = !menuOpen"
+      [attr.aria-expanded]="menuOpen"
+      aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    
+<nav [class.open]="menuOpen">
+  <a href="javascript:void(0)" (click)="navigateTo('home')">Home</a>
+  <a href="javascript:void(0)" (click)="navigateTo('about')">About</a>
+  <a href="javascript:void(0)" (click)="navigateTo('services')">Services</a>
+  <a href="javascript:void(0)" (click)="navigateTo('portfolio')">Portfolio</a>
+  <a href="javascript:void(0)" (click)="navigateTo('contact')">
+    Contact Us
+  </a>
+</nav>
+
+
+  </div>
+</header>

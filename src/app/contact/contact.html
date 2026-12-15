@@ -1,11 +1,62 @@
+
 <section class="contact">
   <div class="contact-grid">
-    <form [formGroup]="contactForm" (ngSubmit)="submit()">
-      <mat-form-field appearance="outline"><mat-label>{{ 'Name' | t }}</mat-label><input matInput formControlName="name"></mat-form-field>
-      <mat-form-field appearance="outline"><mat-label>{{ 'Email' | t }}</mat-label><input matInput formControlName="email"></mat-form-field>
-      <mat-form-field appearance="outline"><mat-label>{{ 'Phone' | t }}</mat-label><input matInput formControlName="phone"></mat-form-field>
-      <mat-form-field appearance="outline"><mat-label>{{ 'Message' | t }}</mat-label><textarea rows="3" matInput formControlName="message"></textarea></mat-form-field>
-      <button mat-raised-button class="nav-button" type="submit">{{ 'Send Message' | t }}</button>
+    <form [formGroup]="contactForm" (ngSubmit)="submit()" novalidate>
+
+      <!-- Name -->
+      <mat-form-field appearance="outline"
+        [class.field-invalid]="isInvalid('name')">
+        <mat-label>{{ 'Name' | t }}</mat-label>
+        <input matInput formControlName="name">
+
+        @if (isInvalid('name')) {
+          <mat-error>Name is required.</mat-error>
+        }
+      </mat-form-field>
+
+      <!-- Email -->
+      <mat-form-field appearance="outline"
+        [class.field-invalid]="isInvalid('email')">
+        <mat-label>{{ 'Email' | t }}</mat-label>
+        <input matInput type="email" formControlName="email">
+
+        @if (isInvalid('email')) {
+          <mat-error>
+            @if (contactForm.get('email')?.hasError('required')) {
+              Email is required.
+            } @else {
+              Please enter a valid email address.
+            }
+          </mat-error>
+        }
+      </mat-form-field>
+
+      <!-- Phone -->
+      <mat-form-field appearance="outline"
+        [class.field-invalid]="isInvalid('phone')">
+        <mat-label>{{ 'Phone' | t }}</mat-label>
+        <input matInput type="tel" formControlName="phone">
+
+        @if (isInvalid('phone')) {
+          <mat-error>Phone is required.</mat-error>
+        }
+      </mat-form-field>
+
+      <!-- Message -->
+      <mat-form-field appearance="outline"
+        [class.field-invalid]="isInvalid('message')">
+        <mat-label>{{ 'Message' | t }}</mat-label>
+        <textarea rows="3" matInput formControlName="message"></textarea>
+
+        @if (isInvalid('message')) {
+          <mat-error>Message is required.</mat-error>
+        }
+      </mat-form-field>
+
+      <button mat-raised-button class="nav-button" type="submit">
+        {{ 'Send Message' | t }}
+      </button>
+
     </form>
   </div>
 </section>

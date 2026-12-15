@@ -92,3 +92,29 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* Invalid Angular Material fields */
+mat-form-field.field-invalid {
+
+  --mdc-outlined-text-field-outline-color: #e53935;
+  --mdc-outlined-text-field-hover-outline-color: #e53935;
+  --mdc-outlined-text-field-focus-outline-color: #e53935;
+
+  --mdc-outlined-text-field-label-text-color: #e53935;
+  --mdc-outlined-text-field-focus-label-text-color: #e53935;
+}
+
+/* Error message */
+mat-form-field.field-invalid mat-error {
+  color: #e53935;
+}
+
+/* Invalid field background */
+mat-form-field.field-invalid {
+  background-color: transparent;
+}
+
+/* Error field focus */
+mat-form-field.field-invalid.mat-focused {
+  --mdc-outlined-text-field-focus-outline-color: #e53935;
+}
