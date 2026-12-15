@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+
+import { Component, Inject, PLATFORM_ID } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 
 @Component({
   selector: 'app-header',
@@ -8,13 +10,21 @@ import { Component } from '@angular/core';
 export class Header {
   menuOpen = false;
 
+  constructor(
+    @Inject(PLATFORM_ID) private platformId: Object
+  ) {}
+
   navigateTo(sectionId: string): void {
     this.menuOpen = false;
-    setTimeout(() => {
-      document.getElementById(sectionId)?.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start'
-      });
-    }, 50);
+
+    // Run scrolling only in the browser
+    if (isPlatformBrowser(this.platformId)) {
+      setTimeout(() => {
+        document.getElementById(sectionId)?.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }, 50);
+    }
   }
 }
