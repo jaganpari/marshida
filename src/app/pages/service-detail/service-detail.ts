@@ -798,6 +798,91 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'seo-services-dubai': {
+  metaDescription:
+    'SEO services in Dubai to improve website structure, search visibility and organic traffic through on-page and technical search engine optimisation.',
+  introduction:
+    'Marshida provides Search Engine Optimization (SEO) services in Dubai to help businesses improve their online visibility and reach relevant audiences. Our approach focuses on website content, technical foundations and search-friendly page structures.',
+  sections: [
+    {
+      heading: 'Professional SEO Services in Dubai',
+      paragraphs: [
+        'Search Engine Optimization (SEO) is the process of improving a website so that search engines can better understand its content and users can find relevant information more easily.',
+        'A structured SEO strategy can support long-term organic visibility by improving website content, page organisation and technical performance.'
+      ]
+    },
+    {
+      heading: 'On-Page SEO Optimisation',
+      paragraphs: [
+        'On-page SEO focuses on improving the content and HTML elements of individual website pages. Clear, useful content helps visitors understand your services and helps search engines interpret each page.',
+        'Our on-page SEO approach may include:'
+      ],
+      bullets: [
+        'Keyword research and relevant keyword placement',
+        'Unique page titles and meta descriptions',
+        'Logical heading structures',
+        'Descriptive URLs and internal links',
+        'Useful and well-organised website content'
+      ]
+    },
+    {
+      heading: 'Technical SEO Foundations',
+      paragraphs: [
+        'Technical SEO focuses on aspects of a website that help search engines crawl, access and understand its pages.',
+        'Depending on the website and project scope, technical improvements may include mobile usability, page performance, sitemap configuration, robots.txt checks and canonical URL setup.'
+      ]
+    },
+    {
+      heading: 'Local SEO for Dubai Businesses',
+      paragraphs: [
+        'Local SEO helps businesses improve their online presence for searches connected to a particular service area or location.',
+        'Relevant local content, consistent business information and an accurately maintained Google Business Profile can support local search visibility.'
+      ]
+    },
+    {
+      heading: 'SEO Content and Website Performance',
+      paragraphs: [
+        'Useful website content should answer visitors’ questions and explain products or services clearly. Regular content improvements can help keep information relevant and useful.',
+        'SEO results take time and depend on competition, website condition, content quality and other search engine factors. No particular ranking or traffic result can be guaranteed.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help review your website and identify SEO improvements based on your business objectives. Our services focus on building a clearer website structure and improving the quality of your online presence.',
+        'Contact our team to discuss your website, target audience and SEO requirements.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is SEO?',
+      answer:
+        'SEO stands for Search Engine Optimization. It involves improving website content and technical elements to help search engines understand pages and users discover relevant information.'
+    },
+    {
+      question: 'How long does SEO take to show results?',
+      answer:
+        'SEO is a gradual process. The time required to see measurable improvements depends on competition, website condition, content quality and the work carried out.'
+    },
+    {
+      question: 'What is local SEO?',
+      answer:
+        'Local SEO focuses on improving a business’s online visibility for searches associated with its location and service area.'
+    },
+    {
+      question: 'Can SEO guarantee the first position on Google?',
+      answer:
+        'No. Search engine rankings are determined by many factors, and no SEO provider can guarantee a particular position on Google.'
+    },
+    {
+      question: 'Does my website need technical SEO?',
+      answer:
+        'Technical SEO helps search engines access and understand your website. Areas such as mobile usability, crawlability, page performance and sitemap configuration can be important.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
