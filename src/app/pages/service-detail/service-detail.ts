@@ -1369,6 +1369,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'trade-licence-new-renewal': {
+  metaDescription:
+    'Trade licence new applications and renewal assistance in Dubai, UAE, including business documentation and administrative support.',
+  introduction:
+    'Marshida provides assistance with new trade licence applications and trade licence renewals in Dubai. We help businesses organise the necessary documentation and understand the administrative procedures involved in maintaining their business licensing requirements.',
+  sections: [
+    {
+      heading: 'Trade Licence Services in Dubai',
+      paragraphs: [
+        'A trade licence is an important requirement for carrying out business activities in accordance with the applicable UAE licensing regulations.',
+        'Businesses need to ensure that their licence details and validity remain aligned with their approved activities and relevant authority requirements.'
+      ]
+    },
+    {
+      heading: 'New Trade Licence Applications',
+      paragraphs: [
+        'Starting a business involves selecting an appropriate activity and completing the registration and licensing procedures required by the relevant authority.',
+        'We can assist with organising application information and preparing the documentation needed for a new trade licence application.'
+      ],
+      bullets: [
+        'Business activity information',
+        'Application documentation preparation',
+        'Organisation of required details',
+        'Administrative application assistance'
+      ]
+    },
+    {
+      heading: 'Trade Licence Renewal',
+      paragraphs: [
+        'Trade licence renewal helps businesses maintain their licensing status and continue operating in accordance with applicable requirements.',
+        'Renewal procedures and required documents may vary depending on the licensing authority, business activity and company circumstances.'
+      ]
+    },
+    {
+      heading: 'Licence Information and Documentation',
+      paragraphs: [
+        'Accurate business information is important when applying for a new licence or renewing an existing one.',
+        'Businesses may need to review licence details, company information and other documents requested by the relevant authority before submitting an application.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help organise the information and documentation required for new trade licence applications and renewals.',
+        'Contact our team to discuss your business activity, licensing jurisdiction and application requirements. Final approval and licence issuance remain with the relevant authority.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is a trade licence in Dubai?',
+      answer:
+        'A trade licence is an official authorisation issued by the relevant licensing authority that permits a business to conduct specified activities, subject to applicable conditions.'
+    },
+    {
+      question: 'Can Marshida assist with a new trade licence?',
+      answer:
+        'Yes. Marshida can assist with organising application information and preparing documentation for new trade licence procedures.'
+    },
+    {
+      question: 'When should I renew my trade licence?',
+      answer:
+        'Businesses should review their licence expiry date and begin the renewal process in accordance with the timelines and requirements of their licensing authority.'
+    },
+    {
+      question: 'What documents are required for trade licence renewal?',
+      answer:
+        'Required documents vary depending on the licensing authority and company circumstances. The relevant authority can confirm the current requirements for your business.'
+    },
+    {
+      question: 'How long does trade licence renewal take?',
+      answer:
+        'Processing times depend on the licensing authority, completeness of the documentation and any additional approvals required.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
