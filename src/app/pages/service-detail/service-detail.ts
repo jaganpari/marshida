@@ -1129,6 +1129,91 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'google-ads-management': {
+  metaDescription:
+    'Google Ads management services in Dubai to help businesses reach potential customers through targeted search advertising and campaign optimisation.',
+  introduction:
+    'Marshida provides Google Ads management services to help businesses promote their products and services through Google advertising. We focus on campaign planning, relevant targeting and ongoing optimisation based on your business objectives.',
+  sections: [
+    {
+      heading: 'Professional Google Ads Management in Dubai',
+      paragraphs: [
+        'Google Ads is an online advertising platform that allows businesses to display paid advertisements across eligible Google advertising networks.',
+        'A well-planned campaign can help businesses reach people searching for relevant products and services, direct visitors to suitable landing pages and encourage enquiries.'
+      ]
+    },
+    {
+      heading: 'Google Search Advertising',
+      paragraphs: [
+        'Search advertising allows businesses to display sponsored results for relevant search queries.',
+        'Campaign planning involves selecting appropriate keywords, preparing advertisement content and organising campaigns around your products, services and target locations.'
+      ],
+      bullets: [
+        'Keyword research and selection',
+        'Search campaign setup',
+        'Advertisement copy preparation',
+        'Location and audience targeting where available',
+        'Relevant landing page selection'
+      ]
+    },
+    {
+      heading: 'Campaign Setup and Configuration',
+      paragraphs: [
+        'A properly structured advertising campaign helps organise advertisements, keywords, budgets and targeting settings.',
+        'Campaign configuration depends on your business goals, advertising budget, target audience and the services you want to promote.'
+      ]
+    },
+    {
+      heading: 'Google Ads Budget and Bidding',
+      paragraphs: [
+        'Businesses can set advertising budgets and choose suitable bidding strategies based on their campaign objectives and available options.',
+        'Advertising costs depend on factors such as competition, keyword demand, targeting and bidding settings. The budget should be planned according to your business requirements.'
+      ]
+    },
+    {
+      heading: 'Campaign Monitoring and Optimisation',
+      paragraphs: [
+        'Campaign monitoring helps identify which advertisements and keywords are contributing to your marketing objectives.',
+        'Depending on the campaign scope, optimisation may include reviewing search terms, adjusting keywords, improving advertisement content and evaluating performance data.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your advertising goals, target customers and budget to help plan a suitable Google Ads campaign.',
+        'Contact our team to discuss your business requirements and online advertising objectives.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is Google Ads?',
+      answer:
+        'Google Ads is Google’s online advertising platform. Businesses can use it to display paid advertisements to relevant audiences across supported Google advertising networks.'
+    },
+    {
+      question: 'How much does Google Ads cost?',
+      answer:
+        'The cost depends on your advertising budget, competition, keywords, bidding strategy and campaign settings. You can plan a budget according to your business requirements.'
+    },
+    {
+      question: 'Can Google Ads help generate business enquiries?',
+      answer:
+        'Google Ads campaigns can be designed to attract relevant visitors and encourage enquiries, but actual results depend on the campaign, offer, competition and landing page experience.'
+    },
+    {
+      question: 'How long does it take to see Google Ads results?',
+      answer:
+        'Campaigns can begin serving advertisements after approval and setup, but meaningful performance evaluation requires sufficient campaign data and depends on the advertising objectives.'
+    },
+    {
+      question: 'Can I control my Google Ads budget?',
+      answer:
+        'Yes. Google Ads provides budget and bidding settings that allow advertisers to manage their campaign spending. Actual costs depend on campaign activity and settings.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
