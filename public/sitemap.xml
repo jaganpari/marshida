@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -5,124 +6,35 @@
     <loc>https://marshidanet.com/</loc>
   </url>
 
-  <url>
-    <loc>https://marshidanet.com/services/vat-registration</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/corporate-tax-registration</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/invoice-preparation-filing</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/letterhead-designing-printing</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/visiting-card-designing-printing</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/professional-cv-making</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/company-stamp-making</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/website-design-development</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/custom-software-development</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/seo-services-dubai</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/mobile-app-development</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/digital-marketing-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/social-media-marketing</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/google-ads-management</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/business-setup-services-dubai</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/local-sponsorship-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/trade-licence-new-renewal</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/tasheel-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/amer-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/medical-typing-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/emirates-id-typing-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/health-insurance-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/dubai-municipality-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/rta-services-dubai</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/dubai-police-e-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/certificate-attestation-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/arabic-english-typing</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/photocopy-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/document-lamination-services</loc>
-  </url>
-
-  <url>
-    <loc>https://marshidanet.com/services/book-binding-services</loc>
-  </url>
+  <url><loc>https://marshidanet.com/services/vat-registration</loc></url>
+  <url><loc>https://marshidanet.com/services/corporate-tax-registration</loc></url>
+  <url><loc>https://marshidanet.com/services/invoice-preparation-filing</loc></url>
+  <url><loc>https://marshidanet.com/services/letterhead-designing-printing</loc></url>
+  <url><loc>https://marshidanet.com/services/visiting-card-designing-printing</loc></url>
+  <url><loc>https://marshidanet.com/services/professional-cv-making</loc></url>
+  <url><loc>https://marshidanet.com/services/company-stamp-making</loc></url>
+  <url><loc>https://marshidanet.com/services/website-design-development</loc></url>
+  <url><loc>https://marshidanet.com/services/custom-software-development</loc></url>
+  <url><loc>https://marshidanet.com/services/seo-services-dubai</loc></url>
+  <url><loc>https://marshidanet.com/services/mobile-app-development</loc></url>
+  <url><loc>https://marshidanet.com/services/digital-marketing-services</loc></url>
+  <url><loc>https://marshidanet.com/services/social-media-marketing</loc></url>
+  <url><loc>https://marshidanet.com/services/google-ads-management</loc></url>
+  <url><loc>https://marshidanet.com/services/business-setup-services-dubai</loc></url>
+  <url><loc>https://marshidanet.com/services/local-sponsorship-services</loc></url>
+  <url><loc>https://marshidanet.com/services/trade-licence-new-renewal</loc></url>
+  <url><loc>https://marshidanet.com/services/tasheel-services</loc></url>
+  <url><loc>https://marshidanet.com/services/amer-services</loc></url>
+  <url><loc>https://marshidanet.com/services/medical-typing-services</loc></url>
+  <url><loc>https://marshidanet.com/services/emirates-id-typing-services</loc></url>
+  <url><loc>https://marshidanet.com/services/health-insurance-services</loc></url>
+  <url><loc>https://marshidanet.com/services/dubai-municipality-services</loc></url>
+  <url><loc>https://marshidanet.com/services/rta-services-dubai</loc></url>
+  <url><loc>https://marshidanet.com/services/dubai-police-e-services</loc></url>
+  <url><loc>https://marshidanet.com/services/certificate-attestation-services</loc></url>
+  <url><loc>https://marshidanet.com/services/arabic-english-letter-typing</loc></url>
+  <url><loc>https://marshidanet.com/services/photocopy-services</loc></url>
+  <url><loc>https://marshidanet.com/services/document-lamination-services</loc></url>
+  <url><loc>https://marshidanet.com/services/book-binding-services</loc></url>
 
 </urlset>
