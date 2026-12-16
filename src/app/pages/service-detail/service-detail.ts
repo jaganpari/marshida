@@ -644,6 +644,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'website-design-development': {
+  metaDescription:
+    'Professional website design and development in Dubai. Responsive, user-friendly websites tailored to your business and online goals.',
+  introduction:
+    'Marshida provides website design and development services in Dubai to help businesses establish a professional online presence. We focus on creating responsive, user-friendly websites that present your services clearly and make it easier for customers to connect with your business.',
+  sections: [
+    {
+      heading: 'Professional Website Design in Dubai',
+      paragraphs: [
+        'Your website is an important part of your business identity. A well-designed website helps visitors understand your business, explore your services and find the information they need.',
+        'We create website layouts that reflect your brand, communicate your business message and provide a consistent experience across different devices.'
+      ]
+    },
+    {
+      heading: 'Responsive and Mobile-Friendly Websites',
+      paragraphs: [
+        'A responsive website adapts its layout to different screen sizes, including desktop computers, laptops, tablets and smartphones.',
+        'We focus on clear navigation, readable content and accessible page layouts to help visitors browse your website comfortably.'
+      ],
+      bullets: [
+        'Desktop and mobile-friendly layouts',
+        'Clear navigation and page structure',
+        'Readable text and organised content',
+        'Consistent branding and visual presentation'
+      ]
+    },
+    {
+      heading: 'Website Development and Functionality',
+      paragraphs: [
+        'Website development involves building the pages and functionality that make your website work. The features can be planned around your business requirements and the type of website you need.',
+        'Depending on the project scope, a website may include service pages, enquiry forms, contact information, image galleries and other useful features.'
+      ]
+    },
+    {
+      heading: 'SEO-Friendly Website Structure',
+      paragraphs: [
+        'A well-organised website structure helps visitors and search engines understand your content. We consider important technical and on-page SEO foundations during website development.',
+        'These may include meaningful page titles, meta descriptions, logical heading structures, descriptive URLs and mobile-friendly layouts. Search engine rankings are not guaranteed.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help you plan and develop a website based on your business objectives, services and preferred design. We work towards delivering a professional online presence that makes your business information easy to access.',
+        'Contact our team to discuss your website requirements and the features you would like to include.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'Why does my business need a website?',
+      answer:
+        'A business website provides an online place where customers can learn about your company, explore your services and find your contact information.'
+    },
+    {
+      question: 'Will my website work on mobile phones?',
+      answer:
+        'We focus on responsive website layouts designed to adapt to mobile phones, tablets and desktop screens.'
+    },
+    {
+      question: 'Can I include separate pages for my services?',
+      answer:
+        'Yes. Your website can include individual service pages so visitors can find detailed information about each service you offer.'
+    },
+    {
+      question: 'Can my website include an enquiry form?',
+      answer:
+        'An enquiry form can be included depending on the project requirements, allowing visitors to send questions or service requests through your website.'
+    },
+    {
+      question: 'Will my website automatically appear at the top of Google?',
+      answer:
+        'No website developer can guarantee a top Google ranking. A properly structured website can support SEO, but search visibility depends on many factors over time.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
