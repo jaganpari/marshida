@@ -2227,6 +2227,85 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+'photocopy-services': {
+  metaDescription:
+    'Reliable photocopy services in Dubai for personal, business and official documents, including black-and-white and colour photocopying.',
+
+  introduction:
+    'Marshida Internet Services provides convenient photocopy services in Dubai for individuals, students and businesses. We assist with duplicating documents clearly for personal, professional and administrative requirements.',
+
+  sections: [
+    {
+      heading: 'Professional Photocopy Services in Dubai',
+      paragraphs: [
+        'Photocopying is a convenient way to create additional copies of important documents for everyday use, office records and administrative submissions.',
+        'Marshida provides photocopy assistance for a range of personal and business documents, with attention to clear and readable results.'
+      ]
+    },
+    {
+      heading: 'Black-and-White and Colour Photocopying',
+      paragraphs: [
+        'Different documents may require different copying formats. Black-and-white copies are suitable for many standard text documents, while colour copies can help preserve charts, images and coloured information.',
+        'Customers can request the appropriate format based on their document requirements and intended use.'
+      ]
+    },
+    {
+      heading: 'Personal and Business Document Copies',
+      paragraphs: [
+        'We assist with photocopying common documents such as forms, letters, certificates, identification documents and business paperwork.',
+        'Customers should check whether the receiving organization requires original documents, certified copies or a specific copying format.'
+      ]
+    },
+    {
+      heading: 'Document Preparation and Copy Quality',
+      paragraphs: [
+        'Proper document placement and readable print quality help ensure that important information is reproduced clearly.',
+        'Our photocopy assistance focuses on producing neat copies suitable for the requested purpose.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Bring your documents to our team and let us know the number and type of copies required. We can assist with the requested photocopying format, subject to document size and service availability.'
+      ],
+      bullets: [
+        'Black-and-white photocopying',
+        'Colour photocopying',
+        'Personal document photocopies',
+        'Business and office document copies',
+        'Forms, letters and certificate copies'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'Do you provide black-and-white photocopying?',
+      answer:
+        'Yes. Black-and-white photocopying is available for suitable personal and business documents.'
+    },
+    {
+      question: 'Can I get colour photocopies?',
+      answer:
+        'Yes. Colour photocopying can be requested for documents containing images, charts or coloured information, subject to service availability.'
+    },
+    {
+      question: 'Can you photocopy certificates and identification documents?',
+      answer:
+        'We can assist with copying suitable documents. Please check whether the receiving authority requires an original, certified copy or a specific document format.'
+    },
+    {
+      question: 'Can I request multiple copies?',
+      answer:
+        'Yes. You can specify the number of copies required when requesting the service.'
+    },
+    {
+      question: 'Are photocopies considered certified copies?',
+      answer:
+        'No. Ordinary photocopies are not certified copies. Certification must be completed by an authorized person or authority where required.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
