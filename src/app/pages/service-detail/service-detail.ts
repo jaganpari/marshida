@@ -2066,6 +2066,87 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+
+'certificate-attestation-services': {
+  metaDescription:
+    'Certificate attestation services in Dubai for educational, personal and commercial documents, with assistance preparing paperwork and completing attestation procedures.',
+
+  introduction:
+    'Marshida Internet Services provides certificate attestation assistance in Dubai for educational, personal and commercial documents. We help customers understand the applicable procedures, organize their paperwork and prepare documents for the relevant authorities.',
+
+  sections: [
+    {
+      heading: 'Certificate Attestation Services in Dubai',
+      paragraphs: [
+        'Certificate attestation is a process used to verify the authenticity of documents for official use in the UAE or another country.',
+        'The required procedure depends on the document type, country of origin and purpose for which the certificate will be used.'
+      ]
+    },
+    {
+      heading: 'Educational Certificate Attestation',
+      paragraphs: [
+        'Educational certificates may require attestation for employment, higher education, professional purposes or other official requirements.',
+        'We assist with understanding the applicable steps and preparing educational documents for the relevant verification and attestation process.'
+      ]
+    },
+    {
+      heading: 'Personal Document Attestation',
+      paragraphs: [
+        'Personal documents such as birth certificates, marriage certificates and other civil documents may require attestation for residency, family or administrative procedures.',
+        'Our team can help identify the documentation requirements based on the intended use of the documents.'
+      ]
+    },
+    {
+      heading: 'Commercial Document Attestation',
+      paragraphs: [
+        'Businesses may need commercial document attestation for company operations, business transactions and official procedures.',
+        'We assist with organizing relevant commercial paperwork and understanding the applicable attestation requirements.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Our team helps customers understand the document attestation process and prepare paperwork for submission to the appropriate authorities.',
+        'Attestation requirements and processing decisions depend on the issuing country, document type and relevant government authorities.'
+      ],
+      bullets: [
+        'Educational certificate attestation assistance',
+        'Personal document attestation guidance',
+        'Commercial document attestation assistance',
+        'Document checking and preparation',
+        'Guidance on applicable attestation procedures'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What is certificate attestation?',
+      answer:
+        'Certificate attestation is a verification process used to authenticate documents for official use. The required steps depend on the document and the country where it was issued.'
+    },
+    {
+      question: 'Which documents may require attestation?',
+      answer:
+        'Educational certificates, birth certificates, marriage certificates and certain commercial documents may require attestation, depending on their intended use.'
+    },
+    {
+      question: 'Can Marshida assist with educational certificate attestation?',
+      answer:
+        'Yes. Marshida can assist with understanding the applicable procedures and preparing educational documents for the relevant attestation process.'
+    },
+    {
+      question: 'How long does certificate attestation take?',
+      answer:
+        'Processing time varies depending on the document type, issuing country, required verification stages and the authorities involved.'
+    },
+    {
+      question: 'Does Marshida issue attested certificates?',
+      answer:
+        'No. Marshida provides administrative assistance. Official verification and attestation are completed by the relevant authorized authorities.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
