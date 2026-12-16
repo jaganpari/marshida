@@ -303,6 +303,91 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'letterhead-designing-printing': {
+  metaDescription:
+    'Professional company letterhead designing and printing in Dubai. Custom business letterheads with your company logo, branding and contact details.',
+
+  introduction:
+    'A professionally designed company letterhead gives your business correspondence a consistent and recognisable identity. Marshida Internet Services LLC offers customised letterhead designing and printing services in Dubai for businesses and professionals.',
+
+  sections: [
+    {
+      heading: 'Professional Company Letterhead Design',
+      paragraphs: [
+        'A company letterhead is an important part of business communication. It is commonly used for quotations, business letters, official correspondence, proposals and other company documents.',
+        'Our design approach focuses on clear layouts, professional presentation and consistent use of your company branding.'
+      ]
+    },
+    {
+      heading: 'Customised Letterhead Design',
+      paragraphs: [
+        'We create letterhead layouts based on your business identity and design preferences. The layout can incorporate your company logo, business name and contact information.'
+      ],
+      bullets: [
+        'Company logo placement.',
+        'Business name and contact details.',
+        'Address, telephone number and email information.',
+        'Website and other relevant business details.',
+        'Professional header and footer layouts.',
+        'Clean and readable document formatting.'
+      ]
+    },
+    {
+      heading: 'Business Branding and Presentation',
+      paragraphs: [
+        'Consistent branding across business documents helps create a professional appearance. Matching colours, typography and logo placement can help your letterhead align with your visiting cards and other corporate stationery.'
+      ]
+    },
+    {
+      heading: 'Letterhead Printing Services in Dubai',
+      paragraphs: [
+        'After the design is finalised, businesses can request printing according to their preferred specifications. Paper size, paper quality, quantity and finishing can be discussed before printing.'
+      ],
+      bullets: [
+        'Standard business letterhead layouts.',
+        'Customised design and printing.',
+        'Colour and black-and-white printing options, where available.',
+        'Printing quantities based on your requirements.',
+        'Design revisions before final approval.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida Internet Services LLC helps businesses create professional letterheads that reflect their corporate identity. We discuss your design requirements, arrange the supplied business information and prepare a layout for your review.'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What is a company letterhead?',
+      answer:
+        'A company letterhead is a branded document layout that usually includes a company logo, business name and contact information. It is used for professional business correspondence.'
+    },
+    {
+      question: 'What information is required for letterhead design?',
+      answer:
+        'You can provide your company logo, business name, address, telephone number, email address and website. Other relevant details can also be included based on your requirements.'
+    },
+    {
+      question: 'Can you create a customised letterhead?',
+      answer:
+        'Yes. Letterhead layouts can be customised according to your company branding, preferred colours and design requirements.'
+    },
+    {
+      question: 'Can I request letterhead printing after the design?',
+      answer:
+        'Yes. Printing requirements, including paper specifications and quantity, can be discussed after the design is finalised.'
+    },
+    {
+      question: 'Can the letterhead match my visiting card design?',
+      answer:
+        'Yes. Matching your letterhead and visiting card design can help maintain consistent branding across your business stationery.'
+    }
+  ]
+},
+
 
   };
 
