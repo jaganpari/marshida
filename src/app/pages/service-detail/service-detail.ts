@@ -967,6 +967,84 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'digital-marketing-services': {
+  metaDescription:
+    'Digital marketing services in Dubai to help businesses build brand awareness, reach potential customers and generate online enquiries.',
+  introduction:
+    'Marshida provides digital marketing services in Dubai to help businesses strengthen their online presence and connect with potential customers. We focus on practical digital strategies that support brand awareness, audience engagement and business growth.',
+  sections: [
+    {
+      heading: 'Professional Digital Marketing Services in Dubai',
+      paragraphs: [
+        'Digital marketing helps businesses promote their products and services through online channels. It provides opportunities to reach relevant audiences, communicate business messages and generate customer enquiries.',
+        'An effective digital marketing approach begins with understanding your business objectives, target audience and available marketing channels.'
+      ]
+    },
+    {
+      heading: 'Search Engine Marketing',
+      paragraphs: [
+        'Search engine marketing helps businesses reach people who are actively searching for relevant products or services.',
+        'Depending on your requirements, campaigns may include paid search advertising, keyword planning, advertisement creation and campaign performance monitoring.'
+      ]
+    },
+    {
+      heading: 'Social Media Marketing',
+      paragraphs: [
+        'Social media platforms allow businesses to communicate with their audiences, share updates and build brand awareness.',
+        'A planned social media approach can include content planning, creative posts, audience engagement and promotional campaigns.'
+      ]
+    },
+    {
+      heading: 'Content and Online Brand Promotion',
+      paragraphs: [
+        'Useful and relevant content helps explain your business offerings and build trust with potential customers.',
+        'Digital content may include website content, promotional graphics, campaign messages and other materials suited to your target audience.'
+      ]
+    },
+    {
+      heading: 'Digital Campaign Monitoring',
+      paragraphs: [
+        'Monitoring campaign performance helps businesses understand how their online marketing activities are performing.',
+        'Depending on the platforms and tools used, performance reviews may consider website visits, audience engagement, enquiries and advertising results.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your marketing objectives and help identify suitable digital channels for promoting your business.',
+        'Contact our team to discuss your target audience, services and digital marketing requirements.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is digital marketing?',
+      answer:
+        'Digital marketing involves promoting products and services through online channels such as search engines, websites, social media and digital advertising platforms.'
+    },
+    {
+      question: 'Which digital marketing channels can businesses use?',
+      answer:
+        'Common channels include search engine optimisation, paid search advertising, social media marketing, email marketing and content marketing.'
+    },
+    {
+      question: 'Is digital marketing suitable for small businesses?',
+      answer:
+        'Yes. Small businesses can use digital marketing to build awareness and reach relevant audiences. The appropriate approach depends on their objectives and budget.'
+    },
+    {
+      question: 'How long does digital marketing take to show results?',
+      answer:
+        'Timelines vary by channel, campaign objectives, competition, budget and audience. Paid advertising and organic marketing can have different performance timelines.'
+    },
+    {
+      question: 'Can digital marketing generate customer enquiries?',
+      answer:
+        'Digital campaigns can be designed to encourage enquiries, but results depend on the offer, audience, website experience, campaign quality and other factors.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
