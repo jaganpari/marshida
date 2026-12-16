@@ -1602,6 +1602,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'medical-typing-services': {
+  metaDescription:
+    'Medical typing services in Dubai, UAE, with assistance for medical fitness applications, healthcare forms and related documentation.',
+  introduction:
+    'Marshida provides medical typing services in Dubai to help individuals organise healthcare-related applications and documentation. We assist with preparing information for applicable medical fitness procedures, forms and other administrative requirements.',
+  sections: [
+    {
+      heading: 'Medical Typing Services in Dubai',
+      paragraphs: [
+        'Medical typing involves preparing and organising information for healthcare-related applications and administrative procedures.',
+        'Accurate personal details and supporting information are important when completing medical forms and submitting related applications.'
+      ]
+    },
+    {
+      heading: 'Medical Fitness Application Assistance',
+      paragraphs: [
+        'Certain UAE residency and employment procedures may involve medical fitness examinations through approved healthcare facilities.',
+        'We can assist with preparing the relevant application information and organising documents for applicable medical fitness procedures.'
+      ],
+      bullets: [
+        'Medical fitness application assistance',
+        'Personal information and form preparation',
+        'Supporting document organisation',
+        'Related administrative paperwork'
+      ]
+    },
+    {
+      heading: 'Healthcare Forms and Documentation',
+      paragraphs: [
+        'Healthcare-related procedures may require forms containing personal details and other supporting information.',
+        'Careful preparation helps ensure that the information entered into the relevant forms is clear and consistent with the documents provided.'
+      ]
+    },
+    {
+      heading: 'Medical Appointment and Application Information',
+      paragraphs: [
+        'Applicants may need to provide accurate information when arranging appointments or completing healthcare-related administrative procedures.',
+        'The applicable requirements depend on the service, healthcare provider and relevant authority.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help prepare medical application information and organise relevant documentation for applicable administrative procedures.',
+        'Contact our team to discuss your requirements. Medical examinations, clinical decisions and approvals are handled by the authorised healthcare providers and relevant authorities.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What are medical typing services?',
+      answer:
+        'Medical typing services involve preparing and organising information for healthcare-related forms, applications and administrative documentation.'
+    },
+    {
+      question: 'Can you assist with medical fitness applications?',
+      answer:
+        'Marshida can assist with preparing information and organising documents for applicable medical fitness application procedures.'
+    },
+    {
+      question: 'What documents may be needed for medical typing?',
+      answer:
+        'Requirements vary depending on the application. Applicants may be asked for identification details, application information and other supporting documents.'
+    },
+    {
+      question: 'Can you arrange a medical fitness examination?',
+      answer:
+        'Marshida can discuss the relevant administrative process, but medical examinations are conducted by authorised healthcare facilities.'
+    },
+    {
+      question: 'Does medical typing include medical advice?',
+      answer:
+        'No. Medical typing is an administrative service and does not include medical diagnosis, treatment or professional medical advice.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
