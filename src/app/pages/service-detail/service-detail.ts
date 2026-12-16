@@ -883,6 +883,90 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'mobile-app-development': {
+  metaDescription:
+    'Mobile app development services in Dubai for businesses seeking user-friendly Android and iOS applications tailored to their requirements.',
+  introduction:
+    'Marshida provides mobile app development services for businesses looking to establish a mobile presence and connect with their customers. We focus on planning and developing applications around business requirements, user needs and project objectives.',
+  sections: [
+    {
+      heading: 'Professional Mobile App Development',
+      paragraphs: [
+        'Mobile applications provide businesses with another way to deliver services, share information and interact with customers.',
+        'A successful app starts with a clear understanding of its purpose, target users and required features. We help plan application solutions around these requirements.'
+      ]
+    },
+    {
+      heading: 'Android and iOS Application Development',
+      paragraphs: [
+        'Mobile applications can be developed for Android devices, Apple iPhones and other supported platforms depending on the project scope.',
+        'The choice of platform and development approach depends on your target audience, required functionality, budget and long-term plans.'
+      ],
+      bullets: [
+        'Android application development',
+        'iOS application development',
+        'Cross-platform app solutions where suitable',
+        'Business-focused mobile applications'
+      ]
+    },
+    {
+      heading: 'User-Friendly App Design',
+      paragraphs: [
+        'An effective mobile application should be easy to navigate and present information clearly.',
+        'We consider screen layouts, navigation, accessibility and the overall user experience when planning application interfaces.'
+      ]
+    },
+    {
+      heading: 'Mobile App Features and Functionality',
+      paragraphs: [
+        'Application features are selected according to the purpose of the project and the needs of its users.',
+        'Depending on the agreed scope, an application may include user accounts, enquiry forms, notifications, information management and integration with other services.'
+      ]
+    },
+    {
+      heading: 'Testing and Application Quality',
+      paragraphs: [
+        'Testing helps identify functional issues and usability problems before an application is released.',
+        'The testing process and supported devices depend on the application requirements and agreed project scope.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your app idea, understand your business objectives and help define the features required for your mobile application.',
+        'Contact our team to discuss your project, preferred platforms and development requirements.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'Can you develop Android and iOS applications?',
+      answer:
+        'Mobile app projects can be planned for Android, iOS or suitable cross-platform development depending on the project requirements.'
+    },
+    {
+      question: 'How long does mobile app development take?',
+      answer:
+        'The development timeline depends on the app complexity, features, integrations, design requirements and testing scope.'
+    },
+    {
+      question: 'Can my app include user accounts and notifications?',
+      answer:
+        'Features such as user accounts and notifications can be considered during project planning, subject to technical requirements and the agreed scope.'
+    },
+    {
+      question: 'Can an existing mobile application be improved?',
+      answer:
+        'Existing applications may be reviewed for design, functionality and performance improvements depending on the available source code and technical condition.'
+    },
+    {
+      question: 'How do I start a mobile app development project?',
+      answer:
+        'Start by explaining your app idea, intended users and the main features you need. These details help define the project requirements and development scope.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
