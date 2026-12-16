@@ -1833,6 +1833,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'dubai-municipality-services': {
+  metaDescription:
+    'Dubai Municipality services assistance for applications, permits, approvals and related documentation for individuals and businesses.',
+  introduction:
+    'Marshida provides assistance with Dubai Municipality services, helping individuals and businesses organise information and documentation for applicable municipal procedures. We support clients with administrative preparation for relevant applications and transactions.',
+  sections: [
+    {
+      heading: 'Dubai Municipality Services',
+      paragraphs: [
+        'Dubai Municipality provides a range of municipal services and digital transactions for residents, businesses and property-related activities.',
+        'The applicable procedures depend on the type of service, applicant circumstances and the relevant municipal requirements.'
+      ]
+    },
+    {
+      heading: 'Municipal Applications and Permits',
+      paragraphs: [
+        'Some business and individual activities may require municipal applications, permits or approvals.',
+        'We can assist with organising the information and supporting documentation requested for applicable municipal procedures.'
+      ],
+      bullets: [
+        'Application information preparation',
+        'Permit documentation assistance',
+        'Supporting document organisation',
+        'Administrative transaction support'
+      ]
+    },
+    {
+      heading: 'Business and Establishment Requirements',
+      paragraphs: [
+        'Certain business activities may involve municipal requirements relating to premises, operations or other regulated matters.',
+        'The applicable conditions depend on the business activity and the relevant Dubai Municipality procedures. Applicants should confirm the requirements with the municipality.'
+      ]
+    },
+    {
+      heading: 'Municipal Documentation Assistance',
+      paragraphs: [
+        'Clear and accurate documentation helps applicants organise their information before submitting municipal applications.',
+        'Our assistance focuses on preparing paperwork and arranging the relevant details for the applicable administrative process.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help individuals and businesses prepare information and organise documentation for applicable Dubai Municipality transactions.',
+        'Contact our team to explain your requirements. Permits, inspections, approvals and final decisions are handled by Dubai Municipality and the relevant authorities.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What services does Dubai Municipality provide?',
+      answer:
+        'Dubai Municipality provides various municipal services relating to public health, environment, buildings, business activities and other municipal functions.'
+    },
+    {
+      question: 'Can you assist with Dubai Municipality applications?',
+      answer:
+        'Marshida can assist with organising application information and supporting documents for applicable municipal procedures.'
+    },
+    {
+      question: 'Are municipal permits required for every business?',
+      answer:
+        'No. Requirements depend on the business activity, premises and applicable municipal regulations.'
+    },
+    {
+      question: 'What documents are required for municipal applications?',
+      answer:
+        'Required documents vary according to the transaction and applicant circumstances. Dubai Municipality can confirm the current requirements.'
+    },
+    {
+      question: 'Does Marshida issue municipal permits or approvals?',
+      answer:
+        'No. Marshida provides administrative assistance. Permits and approvals are issued by Dubai Municipality or the relevant authority.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
