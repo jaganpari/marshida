@@ -721,6 +721,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'custom-software-development': {
+  metaDescription:
+    'Custom software development in Dubai to help businesses automate tasks, streamline operations and improve productivity with tailored software solutions.',
+  introduction:
+    'Marshida provides custom software development services to help businesses simplify their operations and manage their day-to-day activities more efficiently. We focus on software solutions planned around your business processes, requirements and objectives.',
+  sections: [
+    {
+      heading: 'Custom Software Development for Businesses',
+      paragraphs: [
+        'Every business has its own processes and operational requirements. Standard software may not always provide the features or workflow a business needs.',
+        'Custom software is developed around specific business requirements, helping organisations manage tasks and information through solutions designed for their operations.'
+      ]
+    },
+    {
+      heading: 'Business Process Automation',
+      paragraphs: [
+        'Automating repetitive tasks can help reduce manual work and create more consistent business processes.',
+        'Depending on your requirements, a custom application may help manage records, organise information, track activities and simplify routine administrative tasks.'
+      ],
+      bullets: [
+        'Digital record management',
+        'Automated routine workflows',
+        'Business data organisation',
+        'Task and activity tracking'
+      ]
+    },
+    {
+      heading: 'Software Solutions Tailored to Your Needs',
+      paragraphs: [
+        'A software project begins with understanding your requirements and identifying the features needed to support your business.',
+        'The solution may be developed as a web-based application, an internal business tool or another suitable software system depending on the project scope.'
+      ]
+    },
+    {
+      heading: 'Usability, Security and Scalability',
+      paragraphs: [
+        'A useful business application should be straightforward to operate and designed with appropriate data protection considerations.',
+        'We consider usability, maintainability and future business requirements when planning a software solution. Specific security and scalability features depend on the agreed project scope.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your business processes, understand the challenges you want to address and help define a suitable software development project.',
+        'Contact our team to explain your requirements and discuss the features and functionality you need.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is custom software development?',
+      answer:
+        'Custom software development is the process of creating an application or software solution based on the specific requirements and workflows of a business.'
+    },
+    {
+      question: 'What types of software can be developed?',
+      answer:
+        'Depending on the project requirements, solutions may include web applications, internal business tools, workflow systems and digital record management applications.'
+    },
+    {
+      question: 'Can software be designed around my business process?',
+      answer:
+        'Yes. Custom software projects begin by understanding your business processes and identifying the functionality needed to support them.'
+    },
+    {
+      question: 'How long does custom software development take?',
+      answer:
+        'The development timeline depends on the complexity, features, integrations and scope of the project. A timeline can be discussed after reviewing your requirements.'
+    },
+    {
+      question: 'How can I request a software development service?',
+      answer:
+        'You can contact Marshida with your business requirements and explain the problem you want the software to solve. Our team can discuss the project scope with you.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
