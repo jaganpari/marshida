@@ -2306,6 +2306,86 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+'document-lamination-services': {
+  metaDescription:
+    'Professional document lamination services in Dubai to protect certificates, ID cards, photographs and important documents.',
+
+  introduction:
+    'Marshida Internet Services provides document lamination services in Dubai to help protect important documents and printed materials. We assist customers with suitable lamination options for personal, educational and business documents.',
+
+  sections: [
+    {
+      heading: 'Professional Document Lamination in Dubai',
+      paragraphs: [
+        'Lamination adds a protective plastic layer to suitable documents and printed materials. It can help protect them from dust, moisture, stains and everyday handling.',
+        'It is commonly used for documents that need additional protection or a neat, durable finish.'
+      ]
+    },
+    {
+      heading: 'Certificate and Important Document Lamination',
+      paragraphs: [
+        'Customers may request lamination for selected certificates, notices, reference documents and other printed materials.',
+        'Before laminating an original certificate or official document, check whether the receiving authority requires the document to remain unlaminated.'
+      ]
+    },
+    {
+      heading: 'ID Cards and Photographs',
+      paragraphs: [
+        'Suitable identification cards, photographs and printed cards may be laminated to provide an additional protective covering.',
+        'The appropriate lamination option depends on the material, size and intended use of the item.'
+      ]
+    },
+    {
+      heading: 'Lamination Sizes and Finishing',
+      paragraphs: [
+        'Different documents require different sizes and finishing options. Selecting a suitable size helps provide a clean appearance and proper edge coverage.',
+        'Customers can discuss their document dimensions and preferred finish with our team before processing.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Our team can help identify a suitable lamination option based on the document or printed material you bring in.',
+        'We recommend checking document restrictions before laminating originals that may need future verification or official handling.'
+      ],
+      bullets: [
+        'Certificate and document lamination',
+        'Photograph lamination',
+        'Suitable card lamination',
+        'Different document sizes',
+        'Protective finishing for printed materials'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What is document lamination?',
+      answer:
+        'Document lamination involves covering suitable printed materials with a protective plastic layer to help protect them from everyday wear, dust and moisture.'
+    },
+    {
+      question: 'Can certificates be laminated?',
+      answer:
+        'Some certificates can be laminated, but customers should first confirm whether the organization that issued or receives the certificate requires the original document to remain unlaminated.'
+    },
+    {
+      question: 'Can photographs be laminated?',
+      answer:
+        'Yes. Suitable photographs can be laminated, depending on their size and material.'
+    },
+    {
+      question: 'Are different lamination sizes available?',
+      answer:
+        'Lamination options depend on the document dimensions and available materials. Contact our team to discuss your requirements.'
+    },
+    {
+      question: 'Does lamination make a document waterproof?',
+      answer:
+        'Lamination can provide protection against limited moisture exposure, but it does not necessarily make a document completely waterproof.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
