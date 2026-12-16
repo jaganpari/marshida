@@ -1045,6 +1045,90 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'social-media-marketing': {
+  metaDescription:
+    'Social media marketing services in Dubai to build brand awareness, engage customers and improve your business presence across social platforms.',
+  introduction:
+    'Marshida provides social media marketing services in Dubai to help businesses connect with their audiences, strengthen brand awareness and promote their products and services. We focus on content and marketing activities aligned with your business objectives.',
+  sections: [
+    {
+      heading: 'Professional Social Media Marketing in Dubai',
+      paragraphs: [
+        'Social media marketing helps businesses communicate with customers, share updates and develop an online brand presence.',
+        'A consistent social media approach can help businesses present their services, interact with their audience and maintain visibility across relevant platforms.'
+      ]
+    },
+    {
+      heading: 'Social Media Content Creation',
+      paragraphs: [
+        'Useful and engaging content gives your audience reasons to interact with your business and learn more about your services.',
+        'Content planning may include promotional posts, business updates, service highlights and informative graphics based on your brand identity.'
+      ],
+      bullets: [
+        'Promotional social media posts',
+        'Business and service announcements',
+        'Branded graphics and creative content',
+        'Content calendars and post planning'
+      ]
+    },
+    {
+      heading: 'Social Media Account Management',
+      paragraphs: [
+        'Maintaining an active social media presence requires organised content planning and regular account updates.',
+        'Depending on the agreed service scope, account management may include profile updates, post scheduling, content publishing and basic audience engagement.'
+      ]
+    },
+    {
+      heading: 'Social Media Advertising',
+      paragraphs: [
+        'Paid social media campaigns can help businesses reach selected audiences based on available platform targeting options.',
+        'Campaign planning may consider advertising objectives, audience selection, creative materials and budget allocation. Advertising performance is not guaranteed.'
+      ]
+    },
+    {
+      heading: 'Build a Consistent Brand Presence',
+      paragraphs: [
+        'Consistent visual presentation and messaging help customers recognise your business across different social media channels.',
+        'Using suitable brand colours, clear descriptions and relevant content can support a more professional online presence.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your social media goals and help plan suitable content and promotional activities for your business.',
+        'Contact our team to discuss the platforms you use, your target audience and your marketing requirements.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'Which social media platforms can businesses use?',
+      answer:
+        'Businesses may use platforms such as Facebook, Instagram, LinkedIn and other channels depending on their target audience and industry.'
+    },
+    {
+      question: 'Can you create social media posts for my business?',
+      answer:
+        'Social media content may include promotional posts, branded graphics, business updates and service highlights depending on the agreed requirements.'
+    },
+    {
+      question: 'How often should a business post on social media?',
+      answer:
+        'Posting frequency depends on the platform, audience, content resources and marketing objectives. A consistent and manageable schedule is generally preferable.'
+    },
+    {
+      question: 'Can social media marketing help generate enquiries?',
+      answer:
+        'Social media marketing can help businesses reach potential customers and encourage enquiries, although results depend on content, audience, campaign strategy and other factors.'
+    },
+    {
+      question: 'Do I need paid advertising for social media marketing?',
+      answer:
+        'No. Businesses can publish organic content without paid advertising. Paid campaigns are an additional option for reaching selected audiences.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
