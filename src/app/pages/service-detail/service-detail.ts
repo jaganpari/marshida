@@ -1292,6 +1292,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'local-sponsorship-services': {
+  metaDescription:
+    'Local sponsorship assistance in Dubai, UAE, with guidance on sponsorship arrangements, business documentation and related administrative procedures.',
+  introduction:
+    'Marshida provides assistance with local sponsorship arrangements and related business documentation in the UAE. We help businesses understand applicable administrative requirements and organise documentation based on their circumstances.',
+  sections: [
+    {
+      heading: 'Local Sponsorship Services in Dubai',
+      paragraphs: [
+        'Local sponsorship arrangements may be relevant to certain business structures and activities in the UAE. The applicable requirements depend on the jurisdiction, business activity and current regulations.',
+        'Understanding the relevant rules before proceeding can help businesses make informed decisions about their company structure and documentation.'
+      ]
+    },
+    {
+      heading: 'Understanding Sponsorship Arrangements',
+      paragraphs: [
+        'Sponsorship and ownership arrangements can differ depending on the type of business and the applicable legal framework.',
+        'Some activities or structures may have specific requirements, while others may permit different ownership arrangements. Businesses should confirm their eligibility and obligations with the relevant licensing authority or a qualified legal adviser.'
+      ]
+    },
+    {
+      heading: 'Business Documentation Assistance',
+      paragraphs: [
+        'Accurate documentation is important when preparing business applications and related administrative procedures.',
+        'Our assistance may include organising relevant business information, preparing paperwork and helping clients understand the documents requested by the applicable authority.'
+      ],
+      bullets: [
+        'Business documentation preparation',
+        'Organisation of relevant application details',
+        'Assistance with administrative paperwork',
+        'Guidance on related application procedures'
+      ]
+    },
+    {
+      heading: 'Reviewing Your Business Requirements',
+      paragraphs: [
+        'The appropriate arrangement depends on your proposed business activity, company structure and licensing jurisdiction.',
+        'Reviewing these details helps identify the questions and documentation that may need to be addressed before proceeding.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your business circumstances and assist with relevant documentation and administrative requirements.',
+        'Contact our team to explain your requirements. Any sponsorship arrangement must comply with current UAE laws and the requirements of the relevant authority.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is local sponsorship in the UAE?',
+      answer:
+        'Local sponsorship is a term used for certain business-related arrangements involving a UAE national or local entity. Its relevance and legal requirements depend on the business activity and applicable regulations.'
+    },
+    {
+      question: 'Does every Dubai business need a local sponsor?',
+      answer:
+        'No. Requirements depend on the business activity, legal structure and licensing jurisdiction. Some businesses may be eligible for full foreign ownership, while specific activities can have additional conditions.'
+    },
+    {
+      question: 'Can sponsorship requirements differ by business activity?',
+      answer:
+        'Yes. Applicable requirements can vary according to the activity, legal structure, licensing authority and current UAE regulations.'
+    },
+    {
+      question: 'Can Marshida help with sponsorship documentation?',
+      answer:
+        'Marshida can assist with organising relevant business documentation and related administrative procedures, depending on your requirements.'
+    },
+    {
+      question: 'Where can I confirm the applicable sponsorship rules?',
+      answer:
+        'You should confirm the current requirements with the relevant licensing authority or a qualified legal adviser before entering into any arrangement.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
