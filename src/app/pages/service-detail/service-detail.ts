@@ -2147,6 +2147,86 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+'arabic-english-letter-typing': {
+  metaDescription:
+    'Professional Arabic and English letter typing services in Dubai for business letters, official correspondence, application letters and general documentation.',
+
+  introduction:
+    'Marshida Internet Services offers professional Arabic and English letter typing services in Dubai. We help individuals and businesses prepare well-formatted letters, official correspondence and application documents in both languages.',
+
+  sections: [
+    {
+      heading: 'Professional Arabic and English Letter Typing',
+      paragraphs: [
+        'Clear and professionally formatted letters are important for business communication, official applications and everyday administrative requirements.',
+        'Our typing assistance covers Arabic and English documents, with attention to spelling, layout, formatting and presentation.'
+      ]
+    },
+    {
+      heading: 'Business Letters and Official Correspondence',
+      paragraphs: [
+        'Businesses often need professionally prepared letters for customers, suppliers, employees and government-related communication.',
+        'We can assist with typing business correspondence, request letters, confirmation letters and other general business documents based on the information provided.'
+      ]
+    },
+    {
+      heading: 'Application and Request Letters',
+      paragraphs: [
+        'Individuals may need application letters, request letters or supporting correspondence for different administrative purposes.',
+        'We help organize the supplied information into a clear and properly formatted document suitable for the intended purpose.'
+      ]
+    },
+    {
+      heading: 'Arabic and English Document Formatting',
+      paragraphs: [
+        'Arabic and English documents require appropriate text alignment, spacing and formatting to ensure readability.',
+        'Our typing services focus on presenting documents clearly in the requested language and format.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Share your text or document requirements with our team. We can assist with typing, formatting and preparing the final document for your review.',
+        'Customers should verify the accuracy of names, dates, reference numbers and official details before using or submitting any document.'
+      ],
+      bullets: [
+        'Arabic letter typing',
+        'English letter typing',
+        'Business and official correspondence',
+        'Application and request letters',
+        'Document formatting and presentation'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'Do you provide both Arabic and English letter typing?',
+      answer:
+        'Yes. Marshida provides typing assistance for letters and general documents in both Arabic and English.'
+    },
+    {
+      question: 'Can you prepare business letters?',
+      answer:
+        'Yes. We can assist with typing and formatting general business correspondence using the information and instructions provided by the customer.'
+    },
+    {
+      question: 'Can you type application and request letters?',
+      answer:
+        'Yes. We can assist with preparing and formatting application letters, request letters and other general correspondence.'
+    },
+    {
+      question: 'Can I provide my own letter content?',
+      answer:
+        'Yes. You can provide the text or key information, and our team can assist with typing and formatting it.'
+    },
+    {
+      question: 'Can you guarantee acceptance of an official letter?',
+      answer:
+        'No. Marshida provides typing and formatting assistance. Acceptance depends on the receiving organization and its requirements.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
