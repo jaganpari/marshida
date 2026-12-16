@@ -212,6 +212,97 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'invoice-preparation-filing': {
+  metaDescription:
+    'Invoice preparation and filing services in Dubai. Marshida helps businesses organise sales invoices, purchase invoices and financial documents.',
+
+  introduction:
+    'Accurate invoice preparation and organised financial records help businesses manage their daily transactions. Marshida Internet Services LLC provides invoice preparation, filing and document organisation assistance for businesses in Dubai.',
+
+  sections: [
+    {
+      heading: 'Professional Invoice Preparation Services',
+      paragraphs: [
+        'Invoices are important business records that document the sale of goods or provision of services. Well-prepared invoices help businesses maintain clear transaction records and communicate payment details to their customers.',
+        'Marshida assists businesses with preparing and organising invoice documents according to the information and requirements provided by the client.'
+      ]
+    },
+    {
+      heading: 'Sales and Purchase Invoice Organisation',
+      paragraphs: [
+        'Keeping sales and purchase invoices organised makes it easier for businesses to review transactions and maintain supporting financial records.'
+      ],
+      bullets: [
+        'Organising sales invoices issued to customers.',
+        'Sorting purchase invoices received from suppliers.',
+        'Arranging invoices by date, supplier or customer.',
+        'Maintaining organised digital or physical records.',
+        'Helping businesses locate relevant invoice documents when needed.'
+      ]
+    },
+    {
+      heading: 'Invoice Filing and Record Management',
+      paragraphs: [
+        'A consistent filing system can make business administration more efficient. Properly arranged records can also help businesses retrieve supporting documents when reviewing transactions or preparing information for accounting and tax purposes.'
+      ],
+      bullets: [
+        'Invoice classification and document sorting.',
+        'Chronological invoice filing.',
+        'Digital document organisation.',
+        'Sales and purchase invoice record arrangement.',
+        'Supporting document organisation.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida provides practical administrative assistance with invoice preparation and filing for businesses in Dubai. We work with the information supplied by clients to help organise their invoice documents and maintain a clearer record system.'
+      ],
+      bullets: [
+        'Discuss your invoice preparation requirements.',
+        'Help arrange invoice information in a clear format.',
+        'Assist with sorting sales and purchase invoices.',
+        'Organise documents for easier retrieval.',
+        'Help maintain orderly invoice records.'
+      ]
+    },
+    {
+      heading: 'Why Are Organised Invoice Records Important?',
+      paragraphs: [
+        'Organised invoice records help businesses review transactions, track customer and supplier documentation and support their internal record-keeping processes. They can also make it easier to provide relevant supporting information to an accountant or tax professional.'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What is invoice preparation?',
+      answer:
+        'Invoice preparation involves arranging the relevant transaction details into an invoice document, such as business details, customer information, descriptions of goods or services, amounts and applicable tax details.'
+    },
+    {
+      question: 'Can Marshida help organise sales and purchase invoices?',
+      answer:
+        'Yes. Marshida assists businesses with organising sales invoices, purchase invoices and related financial documents.'
+    },
+    {
+      question: 'Can invoices be organised digitally?',
+      answer:
+        'Yes. Invoice records can be arranged in digital folders and organised using suitable categories such as dates, customers or suppliers.'
+    },
+    {
+      question: 'Why should businesses keep invoice records?',
+      answer:
+        'Organised invoice records help businesses review transactions, retrieve supporting documents and maintain their financial records.'
+    },
+    {
+      question: 'Does invoice filing replace accounting services?',
+      answer:
+        'No. Invoice preparation and filing are administrative support services. Accounting, bookkeeping, tax calculations and professional tax advice may require a qualified accounting or tax professional.'
+    }
+  ]
+},
+
 
   };
 
