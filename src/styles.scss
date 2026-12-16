@@ -536,7 +536,7 @@ nav .nav-button {
 /* MOBILE */
 @media (max-width: 600px) {
   .hero {
-    padding: 75px 0 85px;
+    padding: 110px 0 85px;
   }
 
   .hero-text h1 {
@@ -1066,7 +1066,7 @@ nav .nav-button {
   }
 
   .hero {
-    padding: 65px 0;
+    padding: 110px 0 85px;
   }
 
   .hero-content,
@@ -1275,5 +1275,5 @@ html {
 }
 
 section[id] {
-  scroll-margin-top: 90px;
+  scroll-margin-top: 75px;
 }

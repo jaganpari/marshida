@@ -52,3 +52,15 @@
   position: relative;
   z-index: 2;
 }
+
+/* MOBILE HERO TOP SPACING */
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 110px;
+    padding-bottom: 85px;
+  }
+
+  .hero-text {
+    padding-top: 10px;
+  }
+}
