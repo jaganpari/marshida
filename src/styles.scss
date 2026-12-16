@@ -127,11 +127,19 @@ nav .nav-button {
   opacity: 0;
   animation: heroSlideshow 9s infinite;
   transform: scale(1.04);
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
 }
 
 .slide-one {
-  background-image: url('/images/hero-business.jpeg');
-  animation-delay: 0s;
+  background-image: none;
 }
 
 .slide-two {

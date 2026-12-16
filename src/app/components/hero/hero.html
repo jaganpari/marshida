@@ -2,7 +2,8 @@
 
   <!-- Automatic background slideshow -->
   <div class="hero-slides">
-    <div class="hero-slide slide-one"></div>
+    <div class="hero-slide slide-one"><img src="/images/hero-business.jpeg" alt="" fetchpriority="high" loading="eager"
+        width="1599" height="900"></div>
     <div class="hero-slide slide-two"></div>
     <div class="hero-slide slide-three"></div>
   </div>
@@ -42,9 +43,9 @@
         </a>
 
         @if (installPromptAvailable) {
-          <button class="btn install-btn" (click)="installApp()">
-            📲 Install Marshida App
-          </button>
+        <button class="btn install-btn" (click)="installApp()">
+          📲 Install Marshida App
+        </button>
         }
 
       </div>
@@ -112,9 +113,7 @@
       </div>
 
       <div class="floating-circle">
-        <img src="favicon1.png"
-             alt="Marshida Internet Services"
-             class="brand-logo">
+        <img src="favicon1.png" alt="Marshida Internet Services" class="brand-logo">
       </div>
     </div>
 
