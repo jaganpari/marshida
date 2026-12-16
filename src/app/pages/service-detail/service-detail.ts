@@ -125,7 +125,93 @@ export class ServiceDetail implements OnInit {
             'You can contact Marshida through the enquiry section on this website to discuss your business requirements.'
         }
       ]
+    },
+
+'corporate-tax-registration': {
+  metaDescription:
+    'Corporate Tax registration assistance in Dubai, UAE. Marshida helps businesses understand registration requirements and prepare relevant information for FTA applications.',
+
+  introduction:
+    'Corporate Tax registration is an important compliance requirement for many businesses operating in the UAE. Marshida Internet Services LLC assists businesses in Dubai with understanding the registration process and preparing relevant information for submission to the Federal Tax Authority (FTA).',
+
+  sections: [
+    {
+      heading: 'Understanding UAE Corporate Tax',
+      paragraphs: [
+        'The UAE Corporate Tax system applies to the taxable income of businesses and other taxable persons in accordance with the applicable legislation.',
+        'Businesses should understand their tax status, registration obligations and applicable deadlines. The requirements can differ depending on the legal structure and activities of the business.'
+      ]
+    },
+    {
+      heading: 'Who Should Consider Corporate Tax Registration?',
+      paragraphs: [
+        'Businesses and other persons falling within the scope of UAE Corporate Tax may be required to register with the Federal Tax Authority.',
+        'Certain categories may be exempt or subject to specific rules. Registration obligations should be assessed according to the latest FTA guidance and the circumstances of the individual business.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida provides administrative assistance to businesses in Dubai with Corporate Tax registration preparation and related documentation.'
+      ],
+      bullets: [
+        'Discuss your business registration requirements.',
+        'Help organise relevant company information.',
+        'Assist with preparing supporting documents.',
+        'Provide guidance on the registration application process.',
+        'Help you understand the next administrative steps.'
+      ]
+    },
+    {
+      heading: 'Information to Prepare',
+      paragraphs: [
+        'The information needed depends on your business structure and circumstances. You may find it useful to prepare the following information before starting the registration process.'
+      ],
+      bullets: [
+        'Valid trade licence and company details.',
+        'Business contact information.',
+        'Details of owners or authorised representatives, where applicable.',
+        'Relevant identification and supporting documents.',
+        'Existing tax registration information, if applicable.'
+      ]
+    },
+    {
+      heading: 'Why Choose Marshida?',
+      paragraphs: [
+        'Marshida Internet Services LLC supports businesses in Dubai with practical administrative and business services. Our team helps organise information and understand the steps involved in Corporate Tax registration.'
+      ]
     }
+  ],
+
+  faqs: [
+    {
+      question: 'What is UAE Corporate Tax?',
+      answer:
+        'UAE Corporate Tax is a direct tax imposed on the taxable income of businesses and other taxable persons under the UAE Corporate Tax legislation.'
+    },
+    {
+      question: 'Does every business need to register for Corporate Tax?',
+      answer:
+        'Registration obligations depend on whether the person falls within the scope of the UAE Corporate Tax rules. Exempt persons and certain other categories may be subject to different requirements.'
+    },
+    {
+      question: 'Where is Corporate Tax registration completed?',
+      answer:
+        'Corporate Tax registration is completed through the UAE Federal Tax Authority services, including its EmaraTax platform.'
+    },
+    {
+      question: 'What documents may be needed?',
+      answer:
+        'Business licence details, company information, contact details and relevant identification or supporting documents may be required. The exact requirements depend on the business.'
+    },
+    {
+      question: 'Can Marshida assist with Corporate Tax registration?',
+      answer:
+        'Marshida can assist with understanding the process and preparing relevant business information and documentation. Registration decisions and approvals remain with the Federal Tax Authority.'
+    }
+  ]
+},
+
 
   };
 
