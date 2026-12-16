@@ -1524,6 +1524,84 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'amer-services': {
+  metaDescription:
+    'Amer services in Dubai, UAE, with assistance for visa applications, residency renewals, entry permits and related immigration documentation.',
+  introduction:
+    'Marshida provides assistance with Amer services in Dubai, helping individuals and families organise documentation for applicable immigration and residency transactions. We support clients with application preparation and related administrative procedures.',
+  sections: [
+    {
+      heading: 'Amer Services in Dubai',
+      paragraphs: [
+        'Amer centres provide authorised channels for various immigration and residency-related transactions connected to the General Directorate of Residency and Foreigners Affairs (GDRFA) in Dubai.',
+        'The available services and application requirements depend on the transaction type and the applicant’s circumstances.'
+      ]
+    },
+    {
+      heading: 'Visa and Residency Services',
+      paragraphs: [
+        'Individuals and families may need assistance with different visa and residency procedures while living, working or visiting the UAE.',
+        'Depending on eligibility and current regulations, relevant transactions may include:'
+      ],
+      bullets: [
+        'Residence visa application assistance',
+        'Residence visa renewal documentation',
+        'Entry permit application support',
+        'Family and dependent visa procedures',
+        'Related immigration documentation'
+      ]
+    },
+    {
+      heading: 'Family Visa and Dependent Applications',
+      paragraphs: [
+        'Residents may wish to sponsor eligible family members or dependants in accordance with applicable UAE immigration requirements.',
+        'Application conditions and supporting documents depend on factors such as the sponsor’s circumstances, the relationship and the type of application.'
+      ]
+    },
+    {
+      heading: 'Immigration Documentation Assistance',
+      paragraphs: [
+        'Accurate documentation and applicant information are important when preparing immigration-related applications.',
+        'We can help organise the information and paperwork requested for applicable transactions before submission through the relevant authorised channel.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can assist with organising documents and preparing information for applicable Amer-related immigration and residency transactions.',
+        'Contact our team to discuss your requirements. Application eligibility, processing and final decisions remain subject to GDRFA and other relevant UAE authority requirements.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What are Amer services in Dubai?',
+      answer:
+        'Amer services provide authorised channels for various immigration and residency transactions connected to the General Directorate of Residency and Foreigners Affairs (GDRFA) in Dubai.'
+    },
+    {
+      question: 'Can I get assistance with residence visa renewal?',
+      answer:
+        'Marshida can assist with organising information and documentation for applicable residence visa renewal procedures, subject to current eligibility requirements.'
+    },
+    {
+      question: 'Can Amer services help with family visas?',
+      answer:
+        'Eligible residents may apply for family or dependent visas through the applicable immigration procedures. Requirements depend on the sponsor and applicant circumstances.'
+    },
+    {
+      question: 'What documents are required for Amer transactions?',
+      answer:
+        'Required documents vary by transaction type and applicant circumstances. The relevant authorised channel can confirm the current requirements.'
+    },
+    {
+      question: 'Does Marshida guarantee visa approval?',
+      answer:
+        'No. Marshida can assist with administrative preparation, but visa eligibility and approval decisions are made by the relevant UAE immigration authorities.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
