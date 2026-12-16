@@ -1679,6 +1679,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'emirates-id-typing-services': {
+  metaDescription:
+    'Emirates ID typing services in Dubai, UAE, with assistance for new applications, renewals, replacement requests and related documentation.',
+  introduction:
+    'Marshida provides Emirates ID typing services in Dubai to help individuals prepare information and documentation for applicable Emirates ID procedures. We assist with organising application details for new applications, renewals and replacement requests.',
+  sections: [
+    {
+      heading: 'Emirates ID Typing Services in Dubai',
+      paragraphs: [
+        'The Emirates ID is an official identity card issued by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) in the UAE.',
+        'Applicants need to provide accurate personal information and supporting documents when completing applicable identity card procedures.'
+      ]
+    },
+    {
+      heading: 'New Emirates ID Applications',
+      paragraphs: [
+        'Individuals who need an Emirates ID may have to complete an application as part of the relevant residency or identity registration procedure.',
+        'We can assist with preparing application information and organising the documents requested for the applicable process.'
+      ],
+      bullets: [
+        'New Emirates ID application assistance',
+        'Personal information preparation',
+        'Supporting document organisation',
+        'Application detail review'
+      ]
+    },
+    {
+      heading: 'Emirates ID Renewal Assistance',
+      paragraphs: [
+        'Emirates ID renewal procedures are subject to the applicant’s identity and residency circumstances.',
+        'Preparing accurate information and checking the documents requested by the relevant authority can help applicants organise their renewal application.'
+      ]
+    },
+    {
+      heading: 'Lost, Damaged or Replacement ID Requests',
+      paragraphs: [
+        'Individuals may need to request a replacement Emirates ID if their card is lost, damaged or requires replacement under applicable procedures.',
+        'The required information and supporting documents depend on the type of request and the applicant’s circumstances.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help prepare application information and organise documentation for applicable Emirates ID procedures.',
+        'Contact our team to discuss your requirements. Card issuance, eligibility and final application decisions remain with ICP and the relevant UAE authorities.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What is an Emirates ID?',
+      answer:
+        'The Emirates ID is an official identity card issued by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) in the UAE.'
+    },
+    {
+      question: 'Can you assist with a new Emirates ID application?',
+      answer:
+        'Marshida can assist with preparing application information and organising supporting documents for applicable new Emirates ID procedures.'
+    },
+    {
+      question: 'Can I get help with Emirates ID renewal?',
+      answer:
+        'Yes. We can assist with organising information and documentation for applicable Emirates ID renewal procedures.'
+    },
+    {
+      question: 'What should I do if my Emirates ID is lost?',
+      answer:
+        'You should follow the applicable ICP replacement procedure. The authority can confirm the current requirements and any supporting documents needed.'
+    },
+    {
+      question: 'Does Marshida issue Emirates ID cards?',
+      answer:
+        'No. Emirates ID cards are issued by ICP. Marshida provides administrative typing and application preparation assistance.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
