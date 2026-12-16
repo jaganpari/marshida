@@ -1446,6 +1446,84 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'tasheel-services': {
+  metaDescription:
+    'Tasheel services in Dubai, UAE, with assistance for MOHRE labour transactions, work permit applications and employment documentation.',
+  introduction:
+    'Marshida provides assistance with Tasheel services in Dubai, helping individuals and businesses with labour-related transactions and documentation procedures. We assist with preparing information and organising paperwork for applicable Ministry of Human Resources and Emiratisation (MOHRE) services.',
+  sections: [
+    {
+      heading: 'Tasheel Services in Dubai',
+      paragraphs: [
+        'Tasheel is associated with services and transactions connected to the UAE Ministry of Human Resources and Emiratisation (MOHRE). These services support employers and employees with various labour-related procedures.',
+        'The available transactions and requirements depend on the applicant, employer circumstances and applicable MOHRE rules.'
+      ]
+    },
+    {
+      heading: 'Labour and Employment Transactions',
+      paragraphs: [
+        'Businesses may need assistance with employment-related applications and documentation when hiring staff or managing workforce records.',
+        'Depending on eligibility and current procedures, relevant transactions may include work permit applications, employment contract processing and other labour-related requests.'
+      ],
+      bullets: [
+        'Work permit application assistance',
+        'Employment contract documentation',
+        'Labour-related application preparation',
+        'Employee and employer information updates',
+        'Administrative transaction support'
+      ]
+    },
+    {
+      heading: 'Work Permit and Employment Documentation',
+      paragraphs: [
+        'Work permit and employment procedures require accurate information and supporting documents.',
+        'Preparing the relevant details carefully can help applicants organise their paperwork before submitting a transaction through the appropriate authorised channel.'
+      ]
+    },
+    {
+      heading: 'MOHRE Procedures and Requirements',
+      paragraphs: [
+        'MOHRE procedures and eligibility conditions may vary depending on the transaction type and individual circumstances.',
+        'Applicants should ensure that they meet the applicable requirements and provide the information requested by the relevant authority.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can assist with organising documents and preparing information for applicable Tasheel-related transactions.',
+        'Contact our team to discuss your requirement. Transaction processing and final decisions are subject to the relevant authority and applicable rules.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What are Tasheel services?',
+      answer:
+        'Tasheel services are associated with labour-related transactions and procedures connected to the UAE Ministry of Human Resources and Emiratisation (MOHRE).'
+    },
+    {
+      question: 'Can I get assistance with work permit applications?',
+      answer:
+        'Marshida can assist with preparing information and organising documentation for applicable work permit procedures, subject to the relevant requirements.'
+    },
+    {
+      question: 'What documents are needed for Tasheel transactions?',
+      answer:
+        'Documents vary depending on the transaction and applicant circumstances. The relevant authority or authorised service channel can confirm the current requirements.'
+    },
+    {
+      question: 'Can employers get help with employment contracts?',
+      answer:
+        'Employers can seek assistance with organising employment contract information and related documentation for applicable procedures.'
+    },
+    {
+      question: 'Are all Tasheel transactions available to every applicant?',
+      answer:
+        'No. Availability and eligibility depend on the transaction type, applicant circumstances and applicable MOHRE requirements.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
