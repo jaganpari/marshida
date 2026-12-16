@@ -1910,6 +1910,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'rta-services-dubai': {
+  metaDescription:
+    'RTA services in Dubai, UAE, with assistance for vehicle registration, driving licence procedures, traffic fine enquiries and related documentation.',
+  introduction:
+    'Marshida provides assistance with Roads and Transport Authority (RTA) services in Dubai. We help individuals and businesses organise information and documentation for applicable vehicle, driving licence and traffic-related transactions.',
+  sections: [
+    {
+      heading: 'RTA Services in Dubai',
+      paragraphs: [
+        'The Roads and Transport Authority (RTA) manages various transport-related services and transactions in Dubai.',
+        'These services cover areas such as vehicle registration, driving licences, public transport and traffic-related procedures.'
+      ]
+    },
+    {
+      heading: 'Vehicle Registration and Renewal',
+      paragraphs: [
+        'Vehicle owners need to follow the applicable registration and renewal procedures to maintain valid vehicle registration.',
+        'We can assist with organising the information and documents requested for applicable vehicle registration transactions.'
+      ],
+      bullets: [
+        'Vehicle registration application assistance',
+        'Vehicle registration renewal documentation',
+        'Vehicle-related administrative support',
+        'Information preparation for applicable transactions'
+      ]
+    },
+    {
+      heading: 'Driving Licence Services',
+      paragraphs: [
+        'Driving licence procedures may include applications, renewals and other transactions depending on the applicant’s circumstances.',
+        'The eligibility conditions and required documents vary according to the type of transaction and applicable RTA rules.'
+      ]
+    },
+    {
+      heading: 'Traffic Fine Enquiries and Related Transactions',
+      paragraphs: [
+        'Vehicle owners and drivers may need to review traffic fines and other vehicle-related information through the applicable official channels.',
+        'We can assist with understanding the administrative steps and organising relevant information for supported transactions.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can help organise documents and prepare information for applicable RTA-related administrative procedures.',
+        'Contact our team to discuss your requirements. Eligibility, transaction processing and final decisions remain subject to RTA rules and the relevant authorities.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'What does RTA stand for in Dubai?',
+      answer:
+        'RTA stands for Roads and Transport Authority, the government authority responsible for various transport-related services in Dubai.'
+    },
+    {
+      question: 'Can you assist with vehicle registration renewal?',
+      answer:
+        'Marshida can assist with organising information and documentation for applicable vehicle registration renewal procedures.'
+    },
+    {
+      question: 'Can I get assistance with driving licence procedures?',
+      answer:
+        'We can help organise information and documents for applicable driving licence transactions, subject to RTA requirements.'
+    },
+    {
+      question: 'Where can I check Dubai traffic fines?',
+      answer:
+        'Traffic fines can be checked through the official RTA and other authorised UAE government channels, depending on the fine and vehicle details.'
+    },
+    {
+      question: 'Does Marshida issue driving licences or vehicle registrations?',
+      answer:
+        'No. Driving licences and vehicle registrations are issued by the relevant authorities. Marshida provides administrative assistance with applicable procedures.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
