@@ -1,12 +1,60 @@
+
+/* =========================================
+   SERVICE DETAIL PAGE
+========================================= */
+
 .service-detail {
   padding: 70px 0;
+  background: #f8faf6;
 }
 
+/* =========================================
+   SERVICE INTRODUCTION
+========================================= */
+
+.service-detail .section-heading {
+  max-width: 100%;
+  margin: 35px auto 35px;
+  padding: 35px 30px;
+
+  background: #ffffff;
+  border: 1px solid #e0e8d9;
+  border-top: 4px solid #548a20;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+
+  h1 {
+    color: #17365d;
+    margin-bottom: 18px;
+  }
+
+  p {
+    max-width: 800px;
+    margin: 18px auto 0;
+    line-height: 1.9;
+    color: #526174;
+  }
+}
+
+/* =========================================
+   MAIN SERVICE CONTENT CARD
+========================================= */
+
 .service-detail-content {
+  padding: 40px;
+
+  background: #ffffff;
+  border: 1px solid #e0e8d9;
+  border-radius: 12px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+
   p {
     line-height: 1.8;
     margin-bottom: 20px;
     text-align: justify;
+    color: #34445a;
   }
 
   ul {
@@ -18,6 +66,7 @@
   li {
     line-height: 1.8;
     margin-bottom: 10px;
+    color: #34445a;
   }
 
   li:last-child {
@@ -25,64 +74,183 @@
   }
 }
 
+/* =========================================
+   CONTENT SECTIONS
+========================================= */
+
 .service-content-section {
   margin-bottom: 35px;
 
   h2 {
+    color: #17365d;
+    font-size: 23px;
     margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e7eddf;
   }
 }
+
+/* =========================================
+   FREQUENTLY ASKED QUESTIONS
+========================================= */
 
 .service-faq {
   margin-top: 45px;
 
   h2 {
-    margin-bottom: 24px;
+    color: #17365d;
+    margin-bottom: 25px;
   }
 
   .faq-item {
-    margin-bottom: 24px;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+
+    background: #f8faf6;
+    border: 1px solid #e5ebdf;
+    border-radius: 8px;
 
     h3 {
+      color: #17365d;
       margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 0;
     }
   }
 }
 
+/* =========================================
+   SERVICE ENQUIRY CARD
+========================================= */
+
 .service-enquiry {
-  margin-top: 45px;
-  padding: 30px;
-  border-radius: 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
+  align-items: center;
+  column-gap: 40px;
+
+  margin-top: 55px;
+  padding: 35px 40px;
+
+  background: #f7faf3;
+  border: 1px solid #dce9ce;
+  border-left: 5px solid #548a20;
+  border-radius: 12px;
+
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.04);
+
+  h2 {
+    grid-column: 1;
+    grid-row: 1;
+
+    color: #17365d;
+    font-size: 25px;
+    margin: 0 0 12px;
+  }
+
+  p {
+    grid-column: 1;
+    grid-row: 2;
+
+    color: #526174;
+    line-height: 1.8;
+    margin: 0;
+    text-align: left;
+  }
+
+  .btn {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: center;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 28px;
+
+    background: #548a20;
+    color: #ffffff;
+
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+
+    transition:
+      background 0.3s ease,
+      transform 0.3s ease;
+
+    &:hover {
+      background: #416d18;
+      transform: translateY(-2px);
+    }
+  }
 }
 
-/* Service page introduction */
-.service-detail .section-heading p {
-  line-height: 1.8;
-  margin-top: 18px;
-  margin-bottom: 30px;
-  max-width: 750px;
-  margin-left: auto;
-  margin-right: auto;
-}
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
 
-/* Service detail paragraphs */
-.service-detail-content p {
-  line-height: 1.8;
-  margin-bottom: 20px;
-}
+@media (max-width: 600px) {
 
-/* Service detail bullet lists */
-.service-detail-content ul {
-  padding-left: 24px;
-  margin-top: 16px;
-  margin-bottom: 28px;
-}
+  .service-detail {
+    padding: 35px 0;
+  }
 
-.service-detail-content li {
-  line-height: 1.8;
-  margin-bottom: 10px;
-}
+  .service-detail .section-heading {
+    padding: 25px 20px;
+    margin-bottom: 22px;
+    margin-top: 55px;
+  }
 
-.service-detail-content li:last-child {
-  margin-bottom: 0;
+  .service-detail-content {
+    padding: 24px 18px;
+
+    p {
+      text-align: left;
+    }
+  }
+
+  .service-content-section {
+    h2 {
+      font-size: 20px;
+    }
+  }
+
+  .service-faq {
+    margin-top: 35px;
+
+    .faq-item {
+      padding: 15px;
+    }
+  }
+
+  .service-enquiry {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+
+    gap: 15px;
+    padding: 25px 20px;
+    margin-top: 40px;
+
+    h2,
+    p,
+    .btn {
+      grid-column: 1;
+      grid-row: auto;
+    }
+
+    h2 {
+      font-size: 22px;
+    }
+
+    .btn {
+      width: 100%;
+      white-space: normal;
+    }
+  }
 }
