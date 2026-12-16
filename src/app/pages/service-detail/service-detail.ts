@@ -560,6 +560,90 @@ export class ServiceDetail implements OnInit {
 },
 
 
+'company-stamp-making': {
+  metaDescription:
+    'Custom company stamp making in Dubai. Professional business stamps featuring your company name, logo and required business details.',
+
+  introduction:
+    'Company stamps are commonly used by businesses for administrative paperwork, internal documentation and business correspondence. Marshida Internet Services LLC provides customised company stamp designing and making services in Dubai.',
+
+  sections: [
+    {
+      heading: 'Professional Company Stamp Making',
+      paragraphs: [
+        'A company stamp can help businesses maintain a consistent presentation across documents and routine administrative processes. The design generally includes relevant company information arranged in a clear and readable format.',
+        'Marshida assists businesses with preparing customised stamp layouts based on the details supplied by the customer.'
+      ]
+    },
+    {
+      heading: 'Types of Business Stamps',
+      paragraphs: [
+        'Different stamp styles may be suitable for different business requirements. Available designs and formats can be discussed when placing your order.'
+      ],
+      bullets: [
+        'Company name stamps.',
+        'Business address stamps.',
+        'Custom text stamps.',
+        'Logo-based stamp designs, where suitable.',
+        'Personalised office and administrative stamps.'
+      ]
+    },
+    {
+      heading: 'Custom Stamp Design',
+      paragraphs: [
+        'The stamp layout can be prepared using your company name, relevant business details and preferred design. We focus on clear text placement and a practical layout suitable for everyday use.'
+      ],
+      bullets: [
+        'Company name and business details.',
+        'Custom text and layout.',
+        'Logo placement, where supported.',
+        'Readable text arrangement.',
+        'Design review before production.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida Internet Services LLC helps customers organise the information required for a customised company stamp. We can discuss your preferred format and prepare a design for review before proceeding with production.'
+      ]
+    },
+    {
+      heading: 'Why Accurate Stamp Details Matter',
+      paragraphs: [
+        'It is important to check the company name, spelling and other details before approving a stamp design. Customers should ensure that the information supplied is accurate and appropriate for their intended use.'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What information is needed to make a company stamp?',
+      answer:
+        'You can provide your company name and the business details you want displayed. A trade licence or other reference information may be useful to confirm the correct spelling and details.'
+    },
+    {
+      question: 'Can I customise my company stamp?',
+      answer:
+        'Yes. The stamp layout can be customised according to your preferred text, business details and suitable design options.'
+    },
+    {
+      question: 'Can a company logo be included?',
+      answer:
+        'Logo inclusion depends on the stamp format and production method. You can provide your logo so the available options can be discussed.'
+    },
+    {
+      question: 'Can I review the stamp design before production?',
+      answer:
+        'The design details can be reviewed and confirmed before production is arranged.'
+    },
+    {
+      question: 'What should I check before ordering a company stamp?',
+      answer:
+        'Check the company name, spelling, contact details and any other information carefully before approving the final design.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
