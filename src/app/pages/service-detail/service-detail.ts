@@ -1756,6 +1756,83 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'health-insurance-services': {
+  metaDescription:
+    'Health insurance services in Dubai, UAE, with assistance for medical insurance applications, policy renewals and related documentation.',
+  introduction:
+    'Marshida provides health insurance assistance in Dubai to help individuals and businesses with medical insurance applications, policy renewals and related documentation. We help clients organise their information and understand the administrative steps involved.',
+  sections: [
+    {
+      heading: 'Health Insurance Services in Dubai',
+      paragraphs: [
+        'Health insurance helps individuals access eligible healthcare services according to the coverage and conditions of their insurance policy.',
+        'In Dubai, health insurance requirements can vary depending on the individual, employer, residency circumstances and applicable regulations.'
+      ]
+    },
+    {
+      heading: 'Medical Insurance Application Assistance',
+      paragraphs: [
+        'Applying for health insurance may involve providing personal details, identification documents and other information requested by the insurance provider.',
+        'We can assist with organising the relevant information and documentation for applicable insurance application procedures.'
+      ],
+      bullets: [
+        'Individual medical insurance application assistance',
+        'Family insurance documentation support',
+        'Employee insurance paperwork assistance',
+        'Application information organisation'
+      ]
+    },
+    {
+      heading: 'Health Insurance Policy Renewal',
+      paragraphs: [
+        'Insurance policies have specific validity periods and renewal conditions. Reviewing policy information before expiry can help individuals and businesses plan their renewal requirements.',
+        'We can assist with organising renewal information and related administrative documentation.'
+      ]
+    },
+    {
+      heading: 'Health Insurance for Individuals and Businesses',
+      paragraphs: [
+        'Individuals, families and employers may have different health insurance needs depending on their circumstances and applicable requirements.',
+        'Coverage, benefits, exclusions, premiums and eligibility are determined by the insurance provider and the selected policy.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can assist with administrative documentation and application preparation related to health insurance requirements.',
+        'Contact our team to discuss your requirements. Policy recommendations, underwriting decisions and insurance coverage are subject to the insurer and applicable regulations.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'Is health insurance required in Dubai?',
+      answer:
+        'Health insurance requirements apply in Dubai under the relevant regulations. The specific obligations depend on the individual’s circumstances and applicable rules.'
+    },
+    {
+      question: 'Can you assist with health insurance applications?',
+      answer:
+        'Marshida can assist with organising information and documentation for applicable health insurance application procedures.'
+    },
+    {
+      question: 'Can I get assistance with policy renewal?',
+      answer:
+        'Yes. We can help organise renewal-related information and documentation, subject to the insurance provider’s requirements.'
+    },
+    {
+      question: 'What documents are needed for health insurance?',
+      answer:
+        'Requirements vary by insurer and policy type. Applicants may be asked for identification details and other supporting information.'
+    },
+    {
+      question: 'Does Marshida provide medical treatment or insurance coverage?',
+      answer:
+        'No. Marshida provides administrative assistance. Medical treatment is provided by healthcare professionals, while insurance coverage is provided by the selected insurer.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
