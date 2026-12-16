@@ -474,6 +474,92 @@ export class ServiceDetail implements OnInit {
 },
 
 
+'professional-cv-making': {
+  metaDescription:
+    'Professional CV writing and design services in Dubai. Create a clear, well-structured CV highlighting your skills, qualifications and work experience.',
+
+  introduction:
+    'A well-prepared CV helps present your professional background, qualifications and skills to potential employers. Marshida Internet Services LLC provides professional CV preparation, formatting and design assistance in Dubai for job seekers and working professionals.',
+
+  sections: [
+    {
+      heading: 'Professional CV Writing and Formatting',
+      paragraphs: [
+        'Your CV is an important document when applying for employment. It should present your experience, education, skills and achievements in a clear and organised format.',
+        'We help arrange the information you provide into a professional document that is easy for recruiters and employers to review.'
+      ]
+    },
+    {
+      heading: 'What Can Be Included in Your CV?',
+      paragraphs: [
+        'A CV can be structured according to your career background, experience and the type of position you are applying for.'
+      ],
+      bullets: [
+        'Professional summary or career objective.',
+        'Employment history and work experience.',
+        'Educational qualifications.',
+        'Professional skills and areas of expertise.',
+        'Training, certifications and achievements.',
+        'Languages and other relevant information.'
+      ]
+    },
+    {
+      heading: 'CV Design and Presentation',
+      paragraphs: [
+        'A professional CV should have clear headings, readable typography and consistent formatting. We help organise the information into a suitable layout while keeping the document professional and easy to navigate.'
+      ],
+      bullets: [
+        'Clean and professional layouts.',
+        'Consistent fonts and formatting.',
+        'Well-organised sections.',
+        'Appropriate spacing and readability.',
+        'Digital document preparation.'
+      ]
+    },
+    {
+      heading: 'CV Assistance for Different Career Levels',
+      paragraphs: [
+        'We assist fresh graduates, experienced professionals, job seekers and individuals looking to update their existing CVs. The content and layout can be arranged according to the information and career goals you provide.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida Internet Services LLC helps you prepare and format your CV using your supplied personal, educational and professional information. You can review the document and request corrections to ensure the details are accurate before finalisation.'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What information is required to prepare a CV?',
+      answer:
+        'You should provide your contact details, educational qualifications, work experience, skills, certifications and other relevant career information.'
+    },
+    {
+      question: 'Can you prepare a CV for fresh graduates?',
+      answer:
+        'Yes. We can help fresh graduates organise their education, projects, internships, skills and other relevant experience into a professional CV.'
+    },
+    {
+      question: 'Can you update my existing CV?',
+      answer:
+        'Yes. You can provide your existing CV and updated information for formatting and content organisation assistance.'
+    },
+    {
+      question: 'Can I request a professional CV design?',
+      answer:
+        'Yes. We can prepare a professional layout with clear sections, readable formatting and a presentation suited to your requirements.'
+    },
+    {
+      question: 'Can I receive my CV in digital format?',
+      answer:
+        'Digital document formats can be discussed when placing your CV preparation request.'
+    }
+  ]
+},
+
+
   };
 
   ngOnInit(): void {
