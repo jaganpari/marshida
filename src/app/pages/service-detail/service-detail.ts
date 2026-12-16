@@ -1214,6 +1214,84 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'business-setup-services-dubai': {
+  metaDescription:
+    'Business setup services in Dubai, UAE. Assistance with company formation, business documentation, trade licence applications and related procedures.',
+  introduction:
+    'Marshida provides business setup assistance in Dubai to help entrepreneurs and businesses navigate company formation procedures and related administrative requirements. We assist with documentation and application preparation based on your business activities and requirements.',
+  sections: [
+    {
+      heading: 'Business Setup Services in Dubai',
+      paragraphs: [
+        'Starting a business in Dubai involves selecting an appropriate business activity, choosing a suitable company structure and completing the applicable registration and licensing procedures.',
+        'Requirements can vary depending on the business activity, licensing authority, jurisdiction and legal structure.'
+      ]
+    },
+    {
+      heading: 'Company Formation Assistance',
+      paragraphs: [
+        'Company formation involves preparing the necessary information and documentation for establishing a business.',
+        'Our assistance may include discussing your proposed business activity, organising application information and helping prepare documents required for the relevant procedures.'
+      ],
+      bullets: [
+        'Initial business setup guidance',
+        'Business activity information',
+        'Company formation documentation',
+        'Application preparation assistance',
+        'Related administrative support'
+      ]
+    },
+    {
+      heading: 'Mainland and Free Zone Business Setup',
+      paragraphs: [
+        'Businesses in Dubai may consider different licensing jurisdictions, including mainland and free zone options.',
+        'The appropriate option depends on factors such as the intended business activity, ownership structure, operational plans and applicable authority requirements. Specific eligibility and licensing conditions should be confirmed with the relevant authority.'
+      ]
+    },
+    {
+      heading: 'Trade Licence and Documentation Support',
+      paragraphs: [
+        'A trade licence is an important part of operating a business in accordance with the applicable licensing requirements.',
+        'We can assist with preparing documentation and organising information for new licence applications and related administrative procedures.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida can discuss your business plans and help identify the documentation and administrative steps relevant to your proposed setup.',
+        'Contact our team to explain your intended business activity and requirements. Final licensing decisions and approvals remain with the relevant government or licensing authority.'
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: 'How can I start a business in Dubai?',
+      answer:
+        'The process generally involves selecting a business activity and suitable legal structure, identifying the relevant licensing authority and completing the applicable registration and licensing procedures.'
+    },
+    {
+      question: 'What is the difference between mainland and free zone company setup?',
+      answer:
+        'Mainland and free zone businesses operate under different licensing frameworks. Their activities, ownership arrangements and operational permissions depend on the relevant authority and applicable regulations.'
+    },
+    {
+      question: 'What documents are needed for business setup?',
+      answer:
+        'Documents vary according to the business activity, legal structure and licensing authority. The relevant authority can confirm the current requirements for your application.'
+    },
+    {
+      question: 'Can Marshida assist with trade licence applications?',
+      answer:
+        'Marshida can assist with documentation preparation and related administrative procedures for trade licence applications, subject to the requirements of the relevant authority.'
+    },
+    {
+      question: 'How long does business setup take in Dubai?',
+      answer:
+        'The timeline depends on the business activity, licensing authority, documentation and required approvals. Processing times can vary between applications.'
+    }
+  ]
+},
+
   };
 
   ngOnInit(): void {
