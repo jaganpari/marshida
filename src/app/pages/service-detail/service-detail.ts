@@ -388,6 +388,91 @@ export class ServiceDetail implements OnInit {
   ]
 },
 
+'visiting-card-designing-printing': {
+  metaDescription:
+    'Custom visiting card designing and printing in Dubai. Professional business cards featuring your company logo, contact details and brand identity.',
+
+  introduction:
+    'A well-designed visiting card makes it easier for customers, clients and business partners to remember and contact you. Marshida Internet Services LLC provides customised visiting card designing and printing services in Dubai.',
+
+  sections: [
+    {
+      heading: 'Professional Visiting Card Design',
+      paragraphs: [
+        'Visiting cards remain a useful business networking tool for professionals, entrepreneurs and companies. A clear and attractive design helps communicate your business identity and essential contact information.',
+        'We help create professional card layouts that reflect your brand and make your contact details easy to read.'
+      ]
+    },
+    {
+      heading: 'Customised Business Card Design',
+      paragraphs: [
+        'Your visiting card can be designed according to your business requirements, preferred colours and branding guidelines.'
+      ],
+      bullets: [
+        'Company logo and business name.',
+        'Personal name and job title.',
+        'Telephone and mobile numbers.',
+        'Email address and website.',
+        'Business address and other relevant details.',
+        'Customised colours, typography and layout.'
+      ]
+    },
+    {
+      heading: 'Business Card Printing Options',
+      paragraphs: [
+        'Once the design is approved, printing specifications can be selected according to your preferences and budget. Available options may vary depending on the selected printing material and finish.'
+      ],
+      bullets: [
+        'Standard visiting card sizes.',
+        'Colour printing.',
+        'Different paper and card stock options.',
+        'Single-sided or double-sided designs.',
+        'Finishing options, where available.'
+      ]
+    },
+    {
+      heading: 'Visiting Cards for Businesses and Professionals',
+      paragraphs: [
+        'We assist companies, small businesses, entrepreneurs and individual professionals who need business cards for meetings, networking events and everyday business communication.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Marshida Internet Services LLC helps organise your business information and prepare a customised visiting card design. You can review the design before proceeding with the agreed printing requirements.'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What information should a visiting card contain?',
+      answer:
+        'A visiting card commonly includes your name, designation, company name, logo, telephone number, email address and website.'
+    },
+    {
+      question: 'Can I get a customised visiting card design?',
+      answer:
+        'Yes. Visiting cards can be customised with your preferred colours, logo, layout and business contact details.'
+    },
+    {
+      question: 'Can visiting cards be printed on both sides?',
+      answer:
+        'Double-sided printing may be available depending on the selected printing specifications.'
+    },
+    {
+      question: 'Can you design visiting cards for an entire company team?',
+      answer:
+        'Yes. We can discuss a consistent visiting card design for multiple employees, with individual names and contact details.'
+    },
+    {
+      question: 'Can my visiting card match my company letterhead?',
+      answer:
+        'Yes. Coordinating the design of your visiting cards and company letterhead helps maintain a consistent corporate identity.'
+    }
+  ]
+},
+
 
   };
 
