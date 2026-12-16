@@ -1,5 +1,7 @@
+
 import { Component } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
+
 import {
   faWhatsapp,
   faFacebook,
@@ -11,7 +13,8 @@ import {
   selector: 'app-footer',
   standalone: true,
   imports: [FontAwesomeModule],
-  templateUrl: './footer.html'
+  templateUrl: './footer.html',
+  styleUrl: './footer.scss'
 })
 export class Footer {
   faWhatsapp = faWhatsapp;
