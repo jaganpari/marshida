@@ -2386,6 +2386,85 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+'book-binding-services': {
+  metaDescription:
+    'Professional book binding services in Dubai for reports, presentations, projects, manuals and important documents, with neat and durable finishing.',
+
+  introduction:
+    'Marshida Internet Services provides book binding services in Dubai for students, professionals and businesses. We help prepare reports, projects, presentations and other documents with neat and durable binding options.',
+
+  sections: [
+    {
+      heading: 'Professional Book Binding Services in Dubai',
+      paragraphs: [
+        'Book binding helps organize loose pages into a neat and convenient document. It is useful for reports, academic projects, business presentations, manuals and other printed materials.',
+        'A suitable binding finish improves document presentation and makes pages easier to handle and store.'
+      ]
+    },
+    {
+      heading: 'Project and Report Binding',
+      paragraphs: [
+        'Students and professionals often need neatly bound projects, assignments, reports and research documents.',
+        'We assist with preparing printed documents for binding, helping create a clean and organized final presentation.'
+      ]
+    },
+    {
+      heading: 'Business Documents and Presentations',
+      paragraphs: [
+        'Businesses may require bound proposals, training materials, company reports, manuals and presentation documents.',
+        'Professional binding helps keep these materials organized for meetings, internal use and document storage.'
+      ]
+    },
+    {
+      heading: 'Binding Options and Finishing',
+      paragraphs: [
+        'The appropriate binding method depends on the number of pages, paper size, document purpose and preferred appearance.',
+        'Customers can discuss available binding options and finishing requirements with our team before placing an order.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Bring your printed pages or discuss your printing and binding requirements with our team. We can help identify a suitable option based on the document and available services.'
+      ],
+      bullets: [
+        'Student project and assignment binding',
+        'Business report binding',
+        'Presentation and proposal binding',
+        'Manual and document binding',
+        'Neat document finishing'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What types of documents can be bound?',
+      answer:
+        'Suitable documents include student projects, reports, presentations, proposals, manuals and other printed materials.'
+    },
+    {
+      question: 'Do you provide binding for student projects?',
+      answer:
+        'Yes. We assist with binding suitable academic projects, assignments and reports.'
+    },
+    {
+      question: 'Can business reports and presentations be bound?',
+      answer:
+        'Yes. We can assist with binding business reports, proposals, manuals and presentation documents.'
+    },
+    {
+      question: 'Are different binding options available?',
+      answer:
+        'Available options depend on document size, page count, materials and finishing requirements. Contact our team to discuss your preferred option.'
+    },
+    {
+      question: 'Can I bring my own printed pages?',
+      answer:
+        'Yes. You can bring your printed pages and discuss the required binding format with our team.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
