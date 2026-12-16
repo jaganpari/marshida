@@ -1986,7 +1986,86 @@ export class ServiceDetail implements OnInit {
     }
   ]
 },
+'dubai-police-e-services': {
+  metaDescription:
+    'Dubai Police e-services assistance for police clearance certificates, traffic fine enquiries, accident reports and related online procedures.',
 
+  introduction:
+    'Get assistance with Dubai Police online services in the UAE. Marshida Internet Services helps individuals and businesses understand available e-services, organize required information and prepare documents for related police transactions.',
+
+  sections: [
+    {
+      heading: 'Dubai Police Online Services',
+      paragraphs: [
+        'Dubai Police provides various digital services that allow residents, visitors and businesses to access police-related information and complete eligible transactions through official online channels.',
+        'Marshida assists customers with understanding available services, preparing information and organizing documents required for relevant applications.'
+      ]
+    },
+    {
+      heading: 'Police Clearance Certificate Assistance',
+      paragraphs: [
+        'A Police Clearance Certificate may be required for employment, immigration, education or other official purposes.',
+        'We can assist with understanding the application process and preparing the information and supporting documents that may be requested through the official Dubai Police channels.'
+      ]
+    },
+    {
+      heading: 'Traffic Fine Enquiries',
+      paragraphs: [
+        'Customers may need assistance accessing traffic fine information and understanding the available enquiry and payment procedures.',
+        'We help customers identify the relevant online service and organize the information needed to make an enquiry through the appropriate official channels.'
+      ]
+    },
+    {
+      heading: 'Accident Reports and Related Services',
+      paragraphs: [
+        'Dubai Police provides online services related to certain traffic accident reports and other police transactions.',
+        'Marshida can assist with understanding the available procedures and preparing relevant information for eligible requests.'
+      ]
+    },
+    {
+      heading: 'How Marshida Can Assist',
+      paragraphs: [
+        'Our team provides administrative assistance with navigating available Dubai Police e-services and organizing application information.',
+        'The availability, eligibility and approval of police services are determined by Dubai Police and the relevant authorities.'
+      ],
+      bullets: [
+        'Guidance on available Dubai Police online services',
+        'Police Clearance Certificate application assistance',
+        'Traffic fine enquiry assistance',
+        'Accident report request guidance',
+        'Document and application information support'
+      ]
+    }
+  ],
+
+  faqs: [
+    {
+      question: 'What are Dubai Police e-services?',
+      answer:
+        'Dubai Police e-services are online services that allow eligible users to access police-related information and complete certain transactions digitally.'
+    },
+    {
+      question: 'Can Marshida assist with a Police Clearance Certificate?',
+      answer:
+        'Yes. Marshida can assist with understanding the application process and preparing the required information. The certificate is issued by the relevant police authority.'
+    },
+    {
+      question: 'Can I enquire about traffic fines?',
+      answer:
+        'Yes. Traffic fine information can be accessed through the appropriate official Dubai Police or other authorized government channels.'
+    },
+    {
+      question: 'Can I request a traffic accident report online?',
+      answer:
+        'Certain accident report services may be available online, depending on the circumstances and the applicable authority procedures.'
+    },
+    {
+      question: 'Does Marshida issue police certificates or approve police requests?',
+      answer:
+        'No. Marshida provides administrative assistance. Certificates, reports and official approvals are issued by the relevant government authorities.'
+    }
+  ]
+},
   };
 
   ngOnInit(): void {
