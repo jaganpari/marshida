@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import {
@@ -8,6 +8,8 @@ import {
   faYoutube,
   faLinkedin
 } from '@fortawesome/free-brands-svg-icons';
+
+import { faArrowUp } from '@fortawesome/free-solid-svg-icons';
 
 @Component({
   selector: 'app-footer',
@@ -21,4 +23,21 @@ export class Footer {
   faFacebook = faFacebook;
   faYoutube = faYoutube;
   faLinkedin = faLinkedin;
+  faArrowUp = faArrowUp;
+
+  showBackToTop = false;
+
+  @HostListener('window:scroll', [])
+  onWindowScroll() {
+    this.showBackToTop = window.scrollY > 300;
+  }
+
+  scrollToTop(event: Event) {
+    event.preventDefault();
+
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
 }

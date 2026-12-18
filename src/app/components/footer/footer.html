@@ -37,8 +37,12 @@
 
     </div>
 
-    <a href="#home" style="color: #b8cce8; text-decoration: underline; font-size: 13px;">
-      Back to top ↑
+    <!-- BACK TO TOP BUTTON -->
+    <a href="#home" class="back-to-top" [class.show]="showBackToTop" (click)="scrollToTop($event)"
+      aria-label="Back to top" title="Back to top">
+
+      <fa-icon [icon]="faArrowUp"></fa-icon>
+
     </a>
 
     <!-- FLOATING WHATSAPP BUTTON -->
