@@ -8,8 +8,7 @@
       "installMode": "prefetch",
       "resources": {
         "files": [
-          "/favicon.ico",
-          "/favicon.png",
+          "/favicon1.webp",
           "/index.html",
           "/manifest.webmanifest",
           "/*.css",

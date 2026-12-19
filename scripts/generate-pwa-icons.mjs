@@ -2,7 +2,7 @@
 import sharp from 'sharp';
 import { mkdir } from 'node:fs/promises';
 
-const source = 'public/favicon.png';
+const source = 'public/favicon1.webp';
 const output = 'public/icons';
 
 const sizes = [72, 96, 128, 144, 152, 192, 384, 512];
