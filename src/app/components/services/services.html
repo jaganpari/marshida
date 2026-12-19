@@ -1,4 +1,3 @@
-
 <section class="section services" id="services">
   <div class="container">
 
@@ -16,24 +15,34 @@
 
     <div class="service-grid">
       @for (service of services; track service.title) {
-        <article class="service-card">
 
-          <div class="service-icon" aria-hidden="true">
-            {{ service.icon }}
-          </div>
+      <article class="service-card">
 
-          <h3>{{ service.title }}</h3>
+        <div class="service-icon" aria-hidden="true">
+          {{ service.icon }}
+        </div>
 
-          <p>{{ service.description }}</p>
+        <h3>{{ service.title }}</h3>
 
-          <a
-  [routerLink]="['/services', service.slug]"
-  [attr.aria-label]="'Learn more about ' + service.title"
->
-  Learn More →
-</a>
+        <p>{{ service.description }}</p>
 
-        </article>
+        <div class="service-actions">
+
+          <a [routerLink]="['/services', service.slug]" class="learn-more-link">
+            Learn More →
+          </a>
+
+          <a [href]="getWhatsAppLink(service.title)" target="_blank" rel="noopener noreferrer" class="whatsapp-link">
+
+            <i class="fa-brands fa-whatsapp"></i>
+            Enquire
+
+          </a>
+
+        </div>
+
+      </article>
+
       }
     </div>
 

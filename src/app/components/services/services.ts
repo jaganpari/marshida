@@ -6,7 +6,8 @@ import { RouterLink } from '@angular/router';
   selector: 'app-services',
   standalone: true,
   imports: [RouterLink],
-  templateUrl: './services.html'
+  templateUrl: './services.html',
+  styleUrl: './services.scss'
 })
 export class Services {
 
@@ -192,5 +193,18 @@ export class Services {
       description: 'Professional book binding services for reports, presentations, projects, manuals and important documents, providing neat and durable binding solutions for students, individuals and businesses.'
     }
   ];
+
+  getWhatsAppLink(serviceName: string): string {
+
+    const phoneNumber = '971509448655';
+
+    const message =
+      `Hello Marshida Internet Services,\n\n` +
+      `I am interested in your ${serviceName} service.\n\n` +
+      `Please share the details, requirements and charges.\n\n` +
+      `Thank you.`;
+
+    return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+  }
 
 }

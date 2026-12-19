@@ -1,118 +1,129 @@
-
 @if (service) {
-  <section class="section service-detail">
 
-    <div class="container">
+<section class="section service-detail">
 
-      <div class="section-heading">
+  <div class="container">
+    <div class="service-navigation">
+      <a href="/#services" class="back-services-btn">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to Services
+      </a>
+    </div>
+    <div class="section-heading">
 
-        <!-- <span class="eyebrow">
+      <!-- <span class="eyebrow">
           MARSHIDA INTERNET SERVICES
         </span> -->
 
-        <h1>{{ service.title }}</h1>
+      <h1>{{ service.title }}</h1>
 
-        @if (pageContent) {
-          <p>{{ pageContent.introduction }}</p>
-        } @else {
-          <p>{{ service.description }}</p>
+      @if (pageContent) {
+      <p>{{ pageContent.introduction }}</p>
+      } @else {
+      <p>{{ service.description }}</p>
+      }
+
+    </div>
+
+    <article class="service-detail-content">
+
+      @if (pageContent) {
+
+      @for (section of pageContent.sections; track section.heading) {
+
+      <section class="service-content-section">
+
+        <h2>{{ section.heading }}</h2>
+
+        @for (paragraph of section.paragraphs; track $index) {
+        <p>{{ paragraph }}</p>
         }
+
+        @if (section.bullets?.length) {
+        <ul>
+          @for (item of section.bullets; track item) {
+          <li>{{ item }}</li>
+          }
+        </ul>
+        }
+
+      </section>
+
+      }
+
+      <section class="service-faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        @for (faq of pageContent.faqs; track faq.question) {
+
+        <div class="faq-item">
+          <h3>{{ faq.question }}</h3>
+          <p>{{ faq.answer }}</p>
+        </div>
+
+        }
+
+      </section>
+
+      } @else {
+
+      <h2>About {{ service.title }}</h2>
+
+      <p>{{ service.description }}</p>
+
+      <p>
+        Contact Marshida Internet Services LLC to discuss
+        your requirements and receive further information
+        about this service.
+      </p>
+
+      }
+
+      <div class="service-enquiry">
+
+        <h2>Need Assistance?</h2>
+
+        <p>
+          Contact our team to discuss your requirements and
+          learn how Marshida can assist you.
+        </p>
+
+        <a href="/#contact" class="btn btn-primary">
+          Enquire About This Service
+        </a>
 
       </div>
 
-      <article class="service-detail-content">
+    </article>
+<div class="service-navigation bottom-navigation">
+  <a href="/#services" class="back-services-btn">
+    <i class="fa-solid fa-arrow-left"></i>
+    Back to Services
+  </a>
+</div>
+  
+  </div>
 
-        @if (pageContent) {
-
-          @for (section of pageContent.sections; track section.heading) {
-
-            <section class="service-content-section">
-
-              <h2>{{ section.heading }}</h2>
-
-              @for (paragraph of section.paragraphs; track $index) {
-                <p>{{ paragraph }}</p>
-              }
-
-              @if (section.bullets?.length) {
-                <ul>
-                  @for (item of section.bullets; track item) {
-                    <li>{{ item }}</li>
-                  }
-                </ul>
-              }
-
-            </section>
-
-          }
-
-          <section class="service-faq">
-
-            <h2>Frequently Asked Questions</h2>
-
-            @for (faq of pageContent.faqs; track faq.question) {
-
-              <div class="faq-item">
-                <h3>{{ faq.question }}</h3>
-                <p>{{ faq.answer }}</p>
-              </div>
-
-            }
-
-          </section>
-
-        } @else {
-
-          <h2>About {{ service.title }}</h2>
-
-          <p>{{ service.description }}</p>
-
-          <p>
-            Contact Marshida Internet Services LLC to discuss
-            your requirements and receive further information
-            about this service.
-          </p>
-
-        }
-
-        <div class="service-enquiry">
-
-          <h2>Need Assistance?</h2>
-
-          <p>
-            Contact our team to discuss your requirements and
-            learn how Marshida can assist you.
-          </p>
-
-          <a href="/#contact" class="btn btn-primary">
-            Enquire About This Service
-          </a>
-
-        </div>
-
-      </article>
-
-    </div>
-
-  </section>
+</section>
 } @else {
 
-  <section class="section">
+<section class="section">
 
-    <div class="container">
+  <div class="container">
 
-      <h1>Service Not Found</h1>
+    <h1>Service Not Found</h1>
 
-      <p>
-        The requested service could not be found.
-      </p>
+    <p>
+      The requested service could not be found.
+    </p>
 
-      <a href="/">
-        Return to Homepage
-      </a>
+    <a href="/">
+      Return to Homepage
+    </a>
 
-    </div>
+  </div>
 
-  </section>
+</section>
 
 }
